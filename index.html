@@ -1,15 +1,23 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="description" content="">
-  <meta name="author" content="">
-  <title>Amran Muhammad | Software Engineer</title>
+  <!--content:head-->
+  <title>Amran Muhammad | Senior QA Automation Engineer</title>
+  <meta name="description" content="Amran Muhammad is a Senior QA Automation Engineer in Sylhet, Bangladesh. Playwright E2E, API and cross-browser testing, backed by full-stack development experience.">
+  <meta name="author" content="Amran Muhammad">
+  <link rel="canonical" href="https://amran-muhammad.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amran-muhammad.github.io/portfolio/">
+  <meta property="og:title" content="Amran Muhammad | Senior QA Automation Engineer">
+  <meta property="og:description" content="Amran Muhammad is a Senior QA Automation Engineer in Sylhet, Bangladesh. Playwright E2E, API and cross-browser testing, backed by full-stack development experience.">
+  <meta property="og:image" content="https://amran-muhammad.github.io/portfolio/assets/img/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amran Muhammad","jobTitle":"Senior QA Automation Engineer with a full-stack background","url":"https://amran-muhammad.github.io/portfolio/","sameAs":["https://github.com/amran-muhammad","https://www.linkedin.com/in/md-amran-1ba14a143/","https://www.facebook.com/mohammed.amran.58/","https://www.instagram.com/amran._.muhammad/"]}</script>
+  <!--/content:head-->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>
     try {
       document.documentElement.setAttribute('data-theme', localStorage.getItem('site-theme') || 'dark');
@@ -22,24 +30,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/color.css">
   <link rel="stylesheet" href="assets/css/custom.css">
-  <link href="../../cdn.materialdesignicons.com/2.0.46/css/materialdesignicons.min.css" rel="stylesheet">
-  <script src="mail.js"></script>
-  <script>
-    function myFunction() {
-      var number = new Date().getFullYear();
-      document.getElementById("myText").innerHTML = number;
-    }
-  </script>
-  <script
-    type="text/javascript"> (function (d, w, c) { (w[c] = w[c] || []).push(function () { try { w.yaCounter41478434 = new Ya.Metrika({ id: 41478434, clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true, trackHash: true }); } catch (e) { } }); var n = d.getElementsByTagName("script")[0], s = d.createElement("script"), f = function () { n.parentNode.insertBefore(s, n); }; s.type = "text/javascript"; s.async = true; s.src = "../../mc.yandex.ru/metrika/watch.js"; if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); } })(document, window, "yandex_metrika_callbacks");</script>
-  <noscript>
-    <div><img src="https://mc.yandex.ru/watch/41478434/1" style="position:absolute; left:-9999px;" alt="" /></div>
-  </noscript>
-  <!-- ManyChat -->
-  <!-- <script src="//widget.manychat.com/936925033180065.js" async="async"></script> -->
 </head>
 
-<body onload="myFunction()">
+<body>
 
   <!--Main menu-->
   <div class="menu">
@@ -49,8 +42,10 @@
           <nav class="">
             <ul>
               <li><a href="#portfolio">Portfolio</a> </li>
-              <li><a href="#hello">Hello</a></li>
+              <li data-section="qa"><a href="#qa">QA Lab</a></li>
+              <li><a href="#hello">About</a></li>
               <li><a href="#resume">Resume</a></li>
+          <li data-section="blog-link" hidden><a href="blog.html">Blog</a></li>
               <!-- <li><a href="#testimonials">testimonials</a></li> -->
               <!-- <li><a href="#blog">blog</a></li> -->
                             <li><a href="#contact">Contact</a></li>
@@ -80,14 +75,14 @@
   <!-- Mobile menu -->
   <div class="mobile-menu d-lg-none" id="mobileMenu" aria-hidden="true">
     <div class="container">
-      <div class="mobile-menu__close">
-        <span><i class="mdi mdi-close" aria-hidden="true"></i></span>
-      </div>
+      <button class="mobile-menu__close" type="button" aria-label="Close menu"></button>
       <nav class="mobile-menu__wrapper">
         <ul>
           <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#hello">Hello</a></li>
+          <li data-section="qa"><a href="#qa">QA Lab</a></li>
+          <li><a href="#hello">About</a></li>
           <li><a href="#resume">Resume</a></li>
+          <li data-section="blog-link" hidden><a href="blog.html">Blog</a></li>
           <!-- <li><a href="#testimonials">testimonials</a></li> -->
           <!-- <li><a href="#blog">blog</a></li> -->
                     <li><a href="#contact">Contact</a></li>
@@ -108,43 +103,21 @@
 
   <!--Header-->
   <!-- <header style="background-image: url(assets/img/rrr.jpeg)"> -->
-  <header id="contact">
+  <header id="top">
     <div class="container">
       <div class="row personal-profile">
-        <div class="col-md-4 personal-profile__avatar">
-          <img class="" src="assets/img/amran-v1234.png" alt="Amran Muhammad portrait">
-        </div>
+        <div class="col-md-4 personal-profile__avatar" data-slot="photo"><!--content:photo--><img src="assets/img/amran-v1234.webp" alt="Portrait of Amran Muhammad" width="720" height="1082" fetchpriority="high"><!--/content:photo--></div>
         <div class="col-md-8">
-          <p class="personal-profile__name">Amran Muhammad_</p>
-          <p class="personal-profile__work">Software QA Engineer</p>
-          <div class="hero-badges">
-            <span>Playwright</span>
-            <span>Automation</span>
-            <span>Full-stack</span>
-          </div>
-          <div class="personal-profile__tag">Available for high-impact projects</div>
+          <h1 class="personal-profile__name" data-slot="name"><!--content:name-->Amran Muhammad_<!--/content:name--></h1>
+          <p class="personal-profile__work" data-slot="title"><!--content:title-->Senior QA Automation Engineer with a full-stack background<!--/content:title--></p>
+          <div class="hero-badges" data-slot="badges"><!--content:badges--><span>Playwright</span><span>Automation</span><span>Full-stack</span><!--/content:badges--></div>
+          <div data-slot="availability"><!--content:availability--><div class="personal-profile__tag">Available for high-impact projects</div><!--/content:availability--></div>
           <div class="personal-profile__contacts">
-            <dl class="contact-list contact-list__opacity-titles">
-              <!-- <dt>Age:</dt>
-              <dd>26</dd> -->
-              <dt>Phone:</dt>
-              <dd><a href="tel:8801303424012">(880) 1303-424012</a></dd>
-              <dt>Email:</dt>
-              <dd><a href="mailto:amran8258@gmail.com">amran8258@gmail.com</a></dd>
-              <dt>Address:</dt>
-              <dd>410/1 Jahanara Monjil, Bagbari, Sylhet 3100, Bangladesh</dd>
-            </dl>
+            <dl class="contact-list contact-list__opacity-titles" data-slot="details"><!--content:details--><dt>Phone:</dt><dd><a href="tel:+8801303424012">+880 1303-424012</a></dd><dt>Email:</dt><dd><a href="mailto:amran8258@gmail.com">amran8258@gmail.com</a></dd><dt>Location:</dt><dd>Sylhet, Bangladesh</dd><!--/content:details--></dl>
           </div>
-          <p class="personal-profile__social">
-            <a href="https://github.com/amran-muhammad" target="_blank" aria-label="GitHub"><i class="fa fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/md-amran-1ba14a143/" target="_blank" aria-label="LinkedIn"><i
-                class="fa fa-linkedin-square"></i></a>
-            <a href="https://www.facebook.com/mohammed.amran.58/" target="_blank" aria-label="Facebook"><i
-                class="fa fa-facebook-square"></i></a>
-            <a href="https://www.instagram.com/amran._.muhammad/" target="_blank" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
-          </p>
+          <p class="personal-profile__social" data-slot="social"><!--content:social--><a href="https://github.com/amran-muhammad" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/md-amran-1ba14a143/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a><a href="https://www.facebook.com/mohammed.amran.58/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook-square" aria-hidden="true"></i></a><a href="https://www.instagram.com/amran._.muhammad/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a><!--/content:social--></p>
           <div class="hero-actions">
-            <a href="assets/MD_Amran_CV.pdf" class="btn btn-primary" download>Download CV</a>
+            <span class="slot" data-slot="cv"><!--content:cv--><a href="assets/MD_Amran_CV.pdf" class="btn btn-primary" download="" target="_blank">Download CV</a><!--/content:cv--></span>
             <a href="#portfolio" class="btn btn-secondary">View Projects</a>
             <a href="#contact" class="btn btn-secondary">Let’s Talk</a>
           </div>
@@ -154,65 +127,81 @@
   </header>
   <!--Header-->
 
+  <main>
+  <!--Portfolio-->
+  <section id="portfolio" class="container section">
+    <div class="portfolio-heading">
+      <div class="portfolio-heading__copy">
+        <span class="portfolio-heading__eyebrow" data-slot="projects-eyebrow"><!--content:projects-eyebrow-->Selected work · 10 live projects<!--/content:projects-eyebrow--></span>
+        <h2 id="portfolio_header" class="section__title" data-slot="projects-heading"><!--content:projects-heading-->Projects I have built_<!--/content:projects-heading--></h2>
+        <p data-slot="projects-intro"><!--content:projects-intro-->SaaS platforms, business tools and web experiences I have built or contributed to. Every project is live, so you can try it yourself.<!--/content:projects-intro--></p>
+      </div>
+      <div class="slot" data-slot="project-request"><!--content:project-request--><a href="mailto:amran8258@gmail.com?subject=I%20want%20a%20project%20like%20one%20in%20your%20portfolio" class="portfolio-heading__cta"><span>Have a project in mind?</span><strong>Request a custom build <i class="fa fa-arrow-right" aria-hidden="true"></i></strong></a><!--/content:project-request--></div>
+    </div>
+
+    <div class="portfolio-toolbar" aria-label="Filter projects">
+      <label class="portfolio-search" for="projectSearch">
+        <i class="fa fa-search" aria-hidden="true"></i>
+        <input id="projectSearch" type="search" placeholder="Search projects or technology" autocomplete="off">
+      </label>
+      <nav class="portfolio-menu" aria-label="Project categories" data-slot="project-categories"><!--content:project-categories--><button class="portfolio-menu__link portfolio-menu__link--active" type="button" data-portfolio-target-tag="all">All</button><button class="portfolio-menu__link" type="button" data-portfolio-target-tag="saas">SaaS</button><button class="portfolio-menu__link" type="button" data-portfolio-target-tag="tools">Tools</button><button class="portfolio-menu__link" type="button" data-portfolio-target-tag="experiences">Experiences</button><button class="portfolio-menu__link" type="button" data-portfolio-target-tag="commerce">Commerce</button><!--/content:project-categories--></nav>
+      <label class="portfolio-sort" for="projectSort"><span class="visually-hidden">Sort projects</span>
+        <select id="projectSort">
+          <option value="position">Recommended</option>
+          <option value="featured">Featured first</option>
+          <option value="newest">Newest</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+    </div>
+    <div class="portfolio-results" aria-live="polite">
+      <span><strong id="projectCount">10</strong> projects available</span>
+      <span class="portfolio-results__status"><i></i> Available for new work</span>
+    </div>
+
+    <p class="portfolio-empty" id="projectEmpty" hidden>No projects match your search. Try another word or category.</p>
+    <div class="portfolio-cards" data-slot="projects"><!--content:projects--><div class="row project-card" data-portfolio-tag="experiences" data-position="0" data-featured="0" data-created="2026-12-29" data-title="Amran TV"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/projects/amrantv.webp" alt="Amran TV channel list and player" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Global Live TV</span><h3 class="project-card__title">Amran TV</h3><p class="project-card__description">Browse and watch live television channels from different countries with fast search, country and category filters, and an immersive full-screen player.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>Live Streaming</li><li>Global Channels</li><li>Responsive UI</li></ul><a href="https://amran-muhammad.github.io/amrantv/" class="project-card__link" target="_blank" rel="noopener">Amran TV</a></div></div><div class="row project-card" data-portfolio-tag="experiences" data-position="1" data-featured="0" data-created="2026-12-29" data-title="ReelVault"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/projects/reelvault.webp" alt="ReelVault movie library" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Streaming Experience</span><h3 class="project-card__title">ReelVault</h3><p class="project-card__description">A Netflix-inspired public-domain movie library with genre browsing, featured titles, search, and a personal watchlist.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>JavaScript</li><li>Movie Discovery</li><li>Responsive UI</li></ul><a href="https://amran-muhammad.github.io/reelvault/" class="project-card__link" target="_blank" rel="noopener">ReelVault</a></div></div><div class="row project-card" data-portfolio-tag="experiences" data-position="2" data-featured="0" data-created="2026-12-29" data-title="Simple Live"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/projects/simple-live.webp" alt="Simple Live video room" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Realtime Video Room</span><h3 class="project-card__title">Simple Live</h3><p class="project-card__description">Video rooms where the host approves every guest. It runs on free hosting, so the first load can take a minute.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>WebRTC</li><li>JavaScript</li><li>Responsive UI</li></ul><a href="https://simplelive.onrender.com/" class="project-card__link" target="_blank" rel="noopener">Simple Live</a></div></div><div class="row project-card" data-portfolio-tag="saas" data-position="3" data-featured="0" data-created="2026-12-29" data-title="Aspire Learning"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/projects/aspire.webp" alt="Aspire Learning home page" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">EdTech Platform</span><h3 class="project-card__title">Aspire Learning</h3><p class="project-card__description">Aspire Learning helps students prepare with exam-board aligned question banks, instant marking, and progress tracking.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>Education</li><li>Question Bank</li><li>Progress Tracking</li></ul><a href="https://aspirelearning.uk" class="project-card__link" target="_blank" rel="noopener">Aspire Learning</a></div></div><div class="row project-card" data-portfolio-tag="saas" data-position="4" data-featured="1" data-created="2026-12-29" data-title="Ezycourse - One platform to build and sell anything"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/ezycourse/ezy.webp" alt="EzyCourse home page screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Featured SaaS</span><h3 class="project-card__title">Ezycourse - One platform to build and sell anything</h3><p class="project-card__description">An all-in-one platform for building and selling online courses. I contributed front-end and back-end work across many of its modules, and now lead its quality engineering.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>Nextjs</li><li>Mysql</li><li>AdonisJS</li></ul><a href="https://ezycourse.com/" class="project-card__link" target="_blank" rel="noopener">Ezycourse - One platform to build and sell anything</a></div></div><div class="row project-card" data-portfolio-tag="saas" data-position="5" data-featured="0" data-created="2026-12-29" data-title="Tenrol - The future of hiring"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/tenrol/ten3.png" alt="Tenrol hiring platform screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">HR Tech</span><h3 class="project-card__title">Tenrol - The future of hiring</h3><p class="project-card__description">Hiring software that helps companies recruit employees, run interviews and review candidates.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>VueJS</li><li>Laravel</li></ul><a href="https://tenrol.com/" class="project-card__link" target="_blank" rel="noopener">Tenrol - The future of hiring</a></div></div><div class="row project-card" data-portfolio-tag="tools" data-position="6" data-featured="0" data-created="2026-12-29" data-title="Easy Image Editor"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/imageeditor/mainimg.JPG" alt="Easy Image Editor screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Productivity Tool</span><h3 class="project-card__title">Easy Image Editor</h3><p class="project-card__description"><strong>Upload Image:</strong> Choose an image file to edit.<br><strong>Apply Filters:</strong> Adjust filters like brightness and saturation using intuitive controls.<br><strong>Edit &amp; Save:</strong> Rotate, flip, and preview changes before saving the edited image.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>Angular</li><li>Css</li><li>TypeScript</li></ul><a href="https://imageditor-tpde.vercel.app/" class="project-card__link" target="_blank" rel="noopener">Easy Image Editor</a></div></div><div class="row project-card" data-portfolio-tag="tools" data-position="7" data-featured="0" data-created="2026-12-29" data-title="Voice to Text Transform"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/voice2text/mainimg.JPG" alt="Voice to Text app screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Voice Tool</span><h3 class="project-card__title">Voice to Text Transform</h3><p class="project-card__description">Start/Stop Voice Recognition with a clean, intuitive UI 🎙️<br><strong>Text-to-Voice Conversion:</strong> Enter text and let the app speak it back!<br>Modern design with interactive animations, making it user-friendly and engaging.<br>Responsive layout for seamless use across devices 🌐</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>Angular</li><li>Web Speech API</li><li>TypeScript</li></ul><a href="https://angular-voice-text.vercel.app/" class="project-card__link" target="_blank" rel="noopener">Voice to Text Transform</a></div></div><div class="row project-card" data-portfolio-tag="tools" data-position="8" data-featured="0" data-created="2026-12-29" data-title="Invoice Maker"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/invoice/mainimg.JPG" alt="Invoice Maker screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">Business Utility</span><h3 class="project-card__title">Invoice Maker</h3><p class="project-card__description">Create an invoice for any kind of store, with fully editable text.<br>Totals are calculated automatically.<br>Download the finished invoice as a PDF.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a href="https://amran-muhammad.github.io/invoice-maker/" class="project-card__link" target="_blank" rel="noopener">Invoice Maker</a></div></div><div class="row project-card" data-portfolio-tag="commerce" data-position="9" data-featured="0" data-created="2026-12-29" data-title="Bahrain Unique"><div class="col-md-6 col-lg-5 project-card__img"><img src="assets/img/bah1.webp" alt="Bahrain Unique shop screenshot" loading="lazy"></div><div class="col-md-6 col-lg-7 project-card__info"><span class="project-card__meta">E-commerce</span><h3 class="project-card__title">Bahrain Unique</h3><p class="project-card__description">An online shop for customers in Bahrain, with product categories, a wishlist, a cart and home delivery.</p><p class="project-card__stack">Used stack:</p><ul class="tags"><li>JavaScript</li><li>NodeJS</li><li>VueJS</li><li>Angular</li><li>MongoDB</li><li>MySQL</li></ul><a href="https://bahrainunique.com/" class="project-card__link" target="_blank" rel="noopener">Bahrain Unique</a></div></div><!--/content:projects--></div>
+  </section>
+  <!--Portfolio-->
+
+  <!--QA in practice-->
+  <section id="qa" data-section="qa" class="container section section--compact">
+    <h2 class="section__title">QA in practice_</h2>
+    <p class="section__description">This website is covered by its own Playwright suite. The tests run on desktop and mobile through GitHub Actions on every push, and the results appear on the quality dashboard. You can also hunt for planted bugs in a small demo shop.</p>
+    <div class="highlights-grid highlights-grid--three">
+      <div class="highlight-card">
+        <h3>Functional</h3>
+        <p>Project search and filters, language and theme switching, navigation, CV download and the contact form.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Accessibility</h3>
+        <p>Automated axe checks in both dark and light themes, plus keyboard control of the mobile menu.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Reliability</h3>
+        <p>Every run fails on JavaScript errors, missing files, broken images or sideways scrolling.</p>
+      </div>
+    </div>
+    <div class="qa-actions">
+      <a href="quality.html" class="btn btn-primary">Quality dashboard</a>
+      <a href="break.html" class="btn btn-secondary">Break this page</a>
+      <a href="https://github.com/amran-muhammad/portfolio/tree/master/tests" class="btn btn-secondary" target="_blank" rel="noopener">View the tests</a>
+    </div>
+  </section>
+  <!--QA in practice-->
+
   <!--Hello-->
   <section id="hello" class="container section">
     <div class="row">
       <div class="col-md-10">
         <h2 id="hello_header" class="section__title">Hi_</h2>
-        <p class="section__description">
-          I am a Senior Software QA Engineer at Appifylab, leveraging my background as a Full-Stack Web Developer to
-          bring
-          a unique, comprehensive perspective to quality assurance.
-        </p>
-        <p class="section__description">
-          I specialize in designing, architecting, and implementing robust automated testing solutions for high-traffic
-          SaaS products like EzyCourse. Utilizing Playwright, I create intuitive, responsive, and reliable automated
-          tests for E2E, cross-browser, and API functionality, integrating them into our CI/CD pipeline.
-        </p>
-
-        <p class="section__description">
-          My development experience allows me to proactively identify architectural risks and potential defects early in
-          the SDLC, write exceptionally clean and testable automation code, and collaborate deeply with engineering
-          teams. I champion modern development and testing practices, continuously mentor junior team members, and am
-          dedicated to ensuring the deployment of scalable, high-quality, and reliable web solutions from concept to
-          production.
-        </p>
-        <!-- <a href="assets/Md-Amran-Web.pdf" class="section_btn site-btn" download><img src="assets/img/img_btn_icon.png"
-            alt="">Download CV</a> -->
+        <div data-slot="about"><!--content:about--><p class="section__description">I am a Senior Software QA Engineer at Appifylab, leveraging my background as a Full-Stack Web Developer to bring a unique, comprehensive perspective to quality assurance.</p><p class="section__description">I specialize in designing, architecting, and implementing robust automated testing solutions for high-traffic SaaS products like EzyCourse. Utilizing Playwright, I create intuitive, responsive, and reliable automated tests for E2E, cross-browser, and API functionality, integrating them into our CI/CD pipeline.</p><p class="section__description">My development experience allows me to proactively identify architectural risks and potential defects early in the SDLC, write exceptionally clean and testable automation code, and collaborate deeply with engineering teams. I champion modern development and testing practices, continuously mentor junior team members, and am dedicated to ensuring the deployment of scalable, high-quality, and reliable web solutions from concept to production.</p><!--/content:about--></div>
       </div>
     </div>
   </section>
   <!--Hello-->
 
-  <section class="container section section--compact">
-    <div class="row">
-      <div class="col-md-12">
-        <h2 class="section__title">Core strengths_</h2>
-      </div>
-    </div>
-    <div class="highlights-grid">
-      <div class="highlight-card">
-        <span class="highlight-icon">01</span>
-        <h3>Quality-first engineering</h3>
-        <p>Designing resilient QA systems that catch issues before they reach production and reduce release risk.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="highlight-icon">02</span>
-        <h3>Automation architecture</h3>
-        <p>Building scalable Playwright-based test ecosystems for E2E, API, and cross-browser validation.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="highlight-icon">03</span>
-        <h3>Full-stack awareness</h3>
-        <p>Bridging frontend, backend, and deployment realities to create smarter, more testable web applications.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="highlight-icon">04</span>
-        <h3>Team enablement</h3>
-        <p>Mentoring junior engineers and fostering a quality mindset across product, QA, and engineering teams.</p>
-      </div>
-    </div>
-  </section>
+  <div data-slot="strengths"><!--content:strengths--><section id="strengths" class="container section section--compact"><h2 class="section__title">Core strengths_</h2><div class="highlights-grid"><div class="highlight-card"><span class="highlight-icon">01</span><h3>Quality-first engineering</h3><p>Designing resilient QA systems that catch issues before they reach production and reduce release risk.</p></div><div class="highlight-card"><span class="highlight-icon">02</span><h3>Automation architecture</h3><p>Building scalable Playwright-based test ecosystems for E2E, API, and cross-browser validation.</p></div><div class="highlight-card"><span class="highlight-icon">03</span><h3>Full-stack awareness</h3><p>Bridging frontend, backend, and deployment realities to create smarter, more testable web applications.</p></div><div class="highlight-card"><span class="highlight-icon">04</span><h3>Team enablement</h3><p>Mentoring junior engineers and fostering a quality mindset across product, QA, and engineering teams.</p></div></div></section><!--/content:strengths--></div>
 
   <hr>
 
@@ -221,611 +210,72 @@
     <div class="row">
       <div class="col-md-10">
         <h2 id="resume_header" class="section__title">Resume_</h2>
-        <p class="section__description">
-          Experienced in all phases of the Software Development and Quality Assurance Lifecycle (SDLC/SQALC), including
-          planning, automated testing, debugging, and continuous integration. I specialize in designing and implementing
-          innovative, tailored quality solutions—from comprehensive test strategies to reliable automation frameworks
-          using Playwright—that help businesses across various industries achieve their objectives for product
-          reliability and performance.
-        </p>
-        <p class="section__description">
-          My proficiency extends to advanced programming tools and frameworks, backed by a strong foundation in
-          mathematics, algorithms, and data-processing logic. This deep technical understanding enables me to not only
-          execute complex testing but also to proactively analyze codebase structure and build resilient, scalable
-          automation code.
-        </p>
+        <div data-slot="background"><!--content:background--><p class="section__description">Experienced in all phases of the Software Development and Quality Assurance Lifecycle (SDLC/SQALC), including planning, automated testing, debugging, and continuous integration. I specialize in designing and implementing innovative, tailored quality solutions—from comprehensive test strategies to reliable automation frameworks using Playwright—that help businesses across various industries achieve their objectives for product reliability and performance.</p><p class="section__description">My proficiency extends to advanced programming tools and frameworks, backed by a strong foundation in mathematics, algorithms, and data-processing logic. This deep technical understanding enables me to not only execute complex testing but also to proactively analyze codebase structure and build resilient, scalable automation code.</p><!--/content:background--></div>
       </div>
     </div>
     <div class="row">
-      <div class="col-md-8 section__resume resume-list">
-        <h3 class="resume-list_title">education</h3>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Leading University, Sylhet </p>
-          <p class="resume-list__block-date">Jan 2015 - Dec 2018</p>
-          <p>
-            Bachelor Computer Science &amp; Engineering
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Sylhet Government College, Sylhet </p>
-          <p class="resume-list__block-date">July 2012 - June 2014</p>
-          <p>
-            HSC
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Balaganj D N High School, Balaganj - Sylhet </p>
-          <p class="resume-list__block-date">Jan 2007 - Jan 2011</p>
-          <p>
-            SSC
-          </p>
-        </div>
-
-      </div>
+      <div class="col-md-8 section__resume resume-list" data-slot="education"><!--content:education--><h3 class="resume-list_title">education</h3><div class="resume-list__block"><p class="resume-list__block-title">Leading University, Sylhet</p><p class="resume-list__block-date">January 2015 - December 2018</p><p>Bachelor of Science in Computer Science &amp; Engineering</p></div><div class="resume-list__block"><p class="resume-list__block-title">Sylhet Government College, Sylhet</p><p class="resume-list__block-date">July 2012 - June 2014</p><p>HSC</p></div><div class="resume-list__block"><p class="resume-list__block-title">Balaganj D N High School, Balaganj - Sylhet</p><p class="resume-list__block-date">January 2007 - January 2011</p><p>SSC</p></div><!--/content:education--></div>
     </div>
     <div class="row">
-      <div class="col-md-8 section__resume resume-list">
-        <h3 class="resume-list_title">employment</h3>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">AppifyLab</p>
-          <p class="resume-list__block-date">November 2025 - Running</p>
-          <p>
-            <strong>Senior Software QA Engineer</strong>
-          </p>
-          <p>
-            I serve as a Senior Software QA Engineer at Appifylab, where I am instrumental in guaranteeing the quality,
-            performance, and reliability of our flagship no-code LMS platform, EzyCourse, and other key SaaS products.
-          </p>
-          <br>
-          <p>
-            My primary focus is on designing, implementing, and maintaining robust automated testing solutions using
-            Playwright. I leverage this modern framework to conduct extensive end-to-end, cross-browser, and API
-            testing, integrating these reliable checks directly into our CI/CD pipelines to ensure swift and confident
-            deployments.
-          </p>
-          <br>
-          <p>
-
-            I am responsible for defining overarching QA strategies, creating detailed test plans, and leading both
-            complex manual and automated testing efforts. Furthermore, I mentor and coach junior QA engineers on
-            automation best practices and collaborate closely with product and development teams to cultivate a
-            comprehensive Quality-First mindset across the organization. Ultimately, my goal is to ensure a flawless and
-            seamless user experience for our global clientele.
-          </p>
-
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">YO Tech Limited</p>
-          <p class="resume-list__block-date">August 2023 - November 2025</p>
-          <p>
-            <strong>Senior Software Developer</strong>
-          </p>
-          <p>
-            I've delivered tailored tech solutions aligning with client goals, including REST APIs and Web apps. My role
-            spanned analysis, design, development, and deployment, with a focus on leading the flagship website
-            creation. Committed to building a strong, innovative core, I seamlessly integrate advancements while
-            upholding industry best practices.
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">AppifyLab</p>
-          <p class="resume-list__block-date">May 2023 - July 2023</p>
-          <p>
-            <strong>Senior Software Engineer</strong>
-          </p>
-          <p>
-            I focused on Adonis, Laravel, Vue, React, and DevOps, crafting, sustaining, and managing applications. I
-            offered tech guidance and mentorship to juniors, impacting architecture, design choices, and deployment
-            procedures.
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Lehoa</p>
-          <p class="resume-list__block-date">May 2022 - October 2023</p>
-          <p>
-            <strong>Mentor, IT Team</strong>
-          </p>
-          <p>
-            I led and evaluated software from Lehoa IT, supervising Vue, Nuxt, and Express.js web app development.
-            Upholding top-tier quality, performance, and user experience remained my priority throughout.
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Human Capital Group WLL, Doha - Qatar</p>
-          <p class="resume-list__block-date">August 2021 - February 2023</p>
-          <p>
-            <strong>System Developer</strong>
-          </p>
-          <p>
-            I developed websites with Laravel, Vue, and utilized ERPNEXT for HRMS. Proficient in Python, JavaScript,
-            jQuery, HTML, CSS, and SCSS, I created SASS-based apps and coded customer front-end applications.
-            Additionally, I oversaw hosting, server setups for domains, and configured cloud platforms, including AWS
-            services like LightSail, EC2, S3, SES, and Route 53.
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">YO Tech Limited</p>
-          <p class="resume-list__block-date">Sept 2020 - July 2021</p>
-          <p>
-            <strong>Software Developer</strong>
-          </p>
-          <p>
-            I built strong web apps with Angular, Node.js, and Express.js, integrating secure payment methods for smooth
-            transactions and ensuring efficient, user-friendly solutions.
-          </p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">AppifyLab</p>
-          <p class="resume-list__block-date">Sept 2019 - September 2020</p>
-          <p>
-            <strong>Software Engineer</strong>
-          </p>
-          <p>
-            I engaged in both front-end and back-end development, demonstrating proficiency across programming
-            languages, frameworks, and databases. I ensured the smooth integration of components, resulting in dynamic
-            web solutions.
-          </p>
-        </div>
-
-      </div>
+      <div class="col-md-8 section__resume resume-list" data-slot="experience"><!--content:experience--><h3 class="resume-list_title">employment</h3><div class="resume-list__block"><p class="resume-list__block-title">AppifyLab</p><p class="resume-list__block-date">November 2025 - Present</p><p><strong>Senior Software QA Engineer</strong></p><p class="resume-list__text">I serve as a Senior Software QA Engineer at Appifylab, where I am instrumental in guaranteeing the quality, performance, and reliability of our flagship no-code LMS platform, EzyCourse, and other key SaaS products.</p><p class="resume-list__text">My primary focus is on designing, implementing, and maintaining robust automated testing solutions using Playwright. I leverage this modern framework to conduct extensive end-to-end, cross-browser, and API testing, integrating these reliable checks directly into our CI/CD pipelines to ensure swift and confident deployments.</p><p class="resume-list__text">I am responsible for defining overarching QA strategies, creating detailed test plans, and leading both complex manual and automated testing efforts. Furthermore, I mentor and coach junior QA engineers on automation best practices and collaborate closely with product and development teams to cultivate a comprehensive Quality-First mindset across the organization. Ultimately, my goal is to ensure a flawless and seamless user experience for our global clientele.</p></div><div class="resume-list__block"><p class="resume-list__block-title">YO Tech Limited</p><p class="resume-list__block-date">August 2023 - November 2025</p><p><strong>Senior Software Developer</strong></p><p class="resume-list__text">I've delivered tailored tech solutions aligning with client goals, including REST APIs and Web apps. My role spanned analysis, design, development, and deployment, with a focus on leading the flagship website creation. Committed to building a strong, innovative core, I seamlessly integrate advancements while upholding industry best practices.</p></div><div class="resume-list__block"><p class="resume-list__block-title">AppifyLab</p><p class="resume-list__block-date">May 2023 - July 2023</p><p><strong>Senior Software Engineer</strong></p><p class="resume-list__text">I focused on Adonis, Laravel, Vue, React, and DevOps, crafting, sustaining, and managing applications. I offered tech guidance and mentorship to juniors, impacting architecture, design choices, and deployment procedures.</p></div><div class="resume-list__block"><p class="resume-list__block-title">Lehoa</p><p class="resume-list__block-date">May 2022 - October 2023</p><p><strong>Mentor, IT Team</strong></p><p class="resume-list__text">I led and evaluated software from Lehoa IT, supervising Vue, Nuxt, and Express.js web app development. Upholding top-tier quality, performance, and user experience remained my priority throughout.</p></div><div class="resume-list__block"><p class="resume-list__block-title">Human Capital Group WLL, Doha - Qatar</p><p class="resume-list__block-date">August 2021 - February 2023</p><p><strong>System Developer</strong></p><p class="resume-list__text">I developed websites with Laravel, Vue, and utilized ERPNEXT for HRMS. Proficient in Python, JavaScript, jQuery, HTML, CSS, and SCSS, I created SaaS-based apps and coded customer front-end applications. Additionally, I oversaw hosting, server setups for domains, and configured cloud platforms, including AWS services like LightSail, EC2, S3, SES, and Route 53.</p></div><div class="resume-list__block"><p class="resume-list__block-title">YO Tech Limited</p><p class="resume-list__block-date">September 2020 - July 2021</p><p><strong>Software Developer</strong></p><p class="resume-list__text">I built strong web apps with Angular, Node.js, and Express.js, integrating secure payment methods for smooth transactions and ensuring efficient, user-friendly solutions.</p></div><div class="resume-list__block"><p class="resume-list__block-title">AppifyLab</p><p class="resume-list__block-date">September 2019 - September 2020</p><p><strong>Software Engineer</strong></p><p class="resume-list__text">I engaged in both front-end and back-end development, demonstrating proficiency across programming languages, frameworks, and databases. I ensured the smooth integration of components, resulting in dynamic web solutions.</p></div><!--/content:experience--></div>
     </div>
-    <div class="row section__resume progress-list js-progress-list">
-      <div class="col-md-12">
-        <h3 class="progress-list__title">Professional skills</h3>
-      </div>
-      <div class="col-md-5 mr-auto">
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">Playwright</span>
-            <span class="progress-list__skill-value">80%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">html5</span>
-            <span class="progress-list__skill-value">80%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">css3, bootstrap 4</span>
-            <span class="progress-list__skill-value">70%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">java script</span>
-            <span class="progress-list__skill-value">85%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">Python</span>
-            <span class="progress-list__skill-value">85%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <div class="col-md-5 mr-auto">
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">PHP, Laravel</span>
-            <span class="progress-list__skill-value">80%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">NodeJS, Express, AdonisJS</span>
-            <span class="progress-list__skill-value">60%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">VueJS, NuxtJS, Angular, Erpnext</span>
-            <span class="progress-list__skill-value">70%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">React</span>
-            <span class="progress-list__skill-value">40%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">Flutter</span>
-            <span class="progress-list__skill-value">20%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-        <div class="progress-list__skill">
-          <p>
-            <span class="progress-list__skill-title">SQL, MySQL, NoSQL, MongoDB</span>
-            <span class="progress-list__skill-value">80%</span>
-          </p>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="section__resume" data-slot="skills"><!--content:skills--><h3 class="resume-list_title">Professional skills</h3><div class="skills-grid"><div class="skill-group"><h4>QA &amp; testing</h4><ul class="tags"><li>Playwright<span class="skill-level">Advanced</span></li><li>E2E testing</li><li>API testing</li><li>Cross-browser testing</li><li>Performance testing</li><li>Test planning</li><li>CI/CD pipelines</li></ul></div><div class="skill-group"><h4>Backend</h4><ul class="tags"><li>Node.js<span class="skill-level">Working</span></li><li>AdonisJS<span class="skill-level">Working</span></li><li>Express.js<span class="skill-level">Working</span></li><li>PHP<span class="skill-level">Advanced</span></li><li>Laravel<span class="skill-level">Advanced</span></li><li>Python<span class="skill-level">Advanced</span></li><li>ERPNext<span class="skill-level">Working</span></li></ul></div><div class="skill-group"><h4>Frontend</h4><ul class="tags"><li>JavaScript<span class="skill-level">Advanced</span></li><li>HTML5<span class="skill-level">Advanced</span></li><li>CSS3<span class="skill-level">Working</span></li><li>React<span class="skill-level">Basic</span></li><li>Vue.js<span class="skill-level">Working</span></li><li>Nuxt.js<span class="skill-level">Working</span></li><li>Angular<span class="skill-level">Working</span></li><li>Ionic</li><li>Flutter<span class="skill-level">Basic</span></li></ul></div><div class="skill-group"><h4>Databases</h4><ul class="tags"><li>PostgreSQL</li><li>MySQL<span class="skill-level">Advanced</span></li><li>MongoDB<span class="skill-level">Advanced</span></li><li>pgvector</li><li>Pinecone</li></ul></div><div class="skill-group"><h4>AI integration</h4><ul class="tags"><li>OpenAI API</li><li>Claude API</li><li>RAG pipelines</li><li>Vector search</li></ul></div><div class="skill-group"><h4>DevOps &amp; cloud</h4><ul class="tags"><li>Docker</li><li>AWS</li><li>Azure</li><li>GCP</li><li>Git</li></ul></div></div><!--/content:skills--></div>
   </section>
   <!--Resume-->
 
-  <!--Portfolio-->
-  <section id="portfolio" class="container section">
-    <div class="portfolio-heading">
-      <div class="portfolio-heading__copy">
-        <span class="portfolio-heading__eyebrow">Product marketplace · 10 live builds</span>
-        <h2 id="portfolio_header" class="section__title">Choose what your business needs_</h2>
-        <p>Explore production-ready ideas across SaaS, commerce, and business tools. Every project is available to try, and every solution can be adapted to your workflow.</p>
-      </div>
-      <a href="mailto:amran8258@gmail.com?subject=I%20want%20a%20project%20like%20one%20in%20your%20portfolio" class="portfolio-heading__cta">
-        <span>Have a project in mind?</span>
-        <strong>Request a custom build <i class="fa fa-arrow-right" aria-hidden="true"></i></strong>
-      </a>
-    </div>
+  <div data-slot="certifications"><!--content:certifications--><!--/content:certifications--></div>
+  <div data-slot="testimonials"><!--content:testimonials--><!--/content:testimonials--></div>
+  <div data-slot="blog"><!--content:blog--><!--/content:blog--></div>
 
-    <div class="portfolio-toolbar" aria-label="Filter projects">
-      <label class="portfolio-search" for="projectSearch">
-        <i class="fa fa-search" aria-hidden="true"></i>
-        <input id="projectSearch" type="search" placeholder="Search projects or technology" autocomplete="off">
-      </label>
-      <nav class="portfolio-menu" aria-label="Project categories">
-        <button class="portfolio-menu__link portfolio-menu__link--active" type="button" data-portfolio-target-tag="all">All</button>
-        <button class="portfolio-menu__link" type="button" data-portfolio-target-tag="saas">SaaS</button>
-        <button class="portfolio-menu__link" type="button" data-portfolio-target-tag="tools">Tools</button>
-        <button class="portfolio-menu__link" type="button" data-portfolio-target-tag="experiences">Experiences</button>
-        <button class="portfolio-menu__link" type="button" data-portfolio-target-tag="commerce">Commerce</button>
-      </nav>
-    </div>
-    <div class="portfolio-results" aria-live="polite">
-      <span><strong id="projectCount">10</strong> projects available</span>
-      <span class="portfolio-results__status"><i></i> Available for new work</span>
-    </div>
-
-    <div class="portfolio-cards">
-      <div class="row project-card project-card--amrantv" data-portfolio-tag="experiences">
-        <div class="col-md-6 col-lg-5 project-card__img project-card__img--amrantv" aria-hidden="true">
-          <div class="amrantv-preview">
-            <aside class="amrantv-preview__sidebar">
-              <strong><i class="fa fa-television"></i> Amran TV</strong>
-              <span>Search channels...</span>
-              <span>Bangladesh</span>
-              <span>Sports</span>
-              <b>T Sports</b>
-            </aside>
-            <div class="amrantv-preview__player">
-              <span class="amrantv-preview__score">ESP &nbsp; 0 - 0 &nbsp; GER</span>
-              <i class="amrantv-preview__field"></i>
-              <small>LIVE</small>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Global Live TV</span>
-          <h3 class="project-card__title">Amran TV</h3>
-          <p class="project-card__description">
-            Browse and watch live television channels from different countries with fast search, country and category filters, and an immersive full-screen player.
-          </p>
-          <p class="project-card__stack">Product features:</p>
-          <ul class="tags">
-            <li>Live Streaming</li>
-            <li>Global Channels</li>
-            <li>Responsive UI</li>
-          </ul>
-          <a href="https://amran-muhammad.github.io/amrantv/" class="project-card__link" target="_blank" rel="noopener">Open Amran TV</a>
-        </div>
-      </div>
-      <div class="row project-card project-card--reelvault" data-portfolio-tag="experiences">
-        <div class="col-md-6 col-lg-5 project-card__img project-card__img--reelvault" aria-hidden="true">
-          <div class="reelvault-preview">
-            <div class="reelvault-preview__nav"><span>◉ REELVAULT</span><small>HOME &nbsp; HORROR &nbsp; SCI-FI &nbsp; COMEDY</small></div>
-            <div class="reelvault-preview__hero"><small>PUBLIC DOMAIN — FREE FOREVER</small><strong>METROPOLIS</strong><span>1927 &nbsp; · &nbsp; Public Domain</span></div>
-            <div class="reelvault-preview__shelf"><i></i><i></i><i></i><i></i></div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Streaming Experience</span>
-          <h3 class="project-card__title">ReelVault</h3>
-          <p class="project-card__description">
-            A Netflix-inspired public-domain movie library with genre browsing, featured titles, search, and a personal watchlist.
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>JavaScript</li>
-            <li>Movie Discovery</li>
-            <li>Responsive UI</li>
-          </ul>
-          <a href="https://amran-muhammad.github.io/reelvault/" class="project-card__link" target="_blank" rel="noopener">Open ReelVault</a>
-        </div>
-      </div>
-      <div class="row project-card project-card--simple-live" data-portfolio-tag="experiences">
-        <div class="col-md-6 col-lg-5 project-card__img project-card__img--simple-live" aria-hidden="true">
-          <div class="simple-live-preview">
-            <div class="simple-live-preview__topline">
-              <span class="simple-live-preview__logo">simple live</span>
-              <span class="simple-live-preview__status">● room open</span>
-            </div>
-            <div class="simple-live-preview__headline">Open the room.<br><strong>Choose who enters.</strong></div>
-            <div class="simple-live-preview__tiles">
-              <span></span><span></span><span></span>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Realtime Video Room</span>
-          <h3 class="project-card__title">Simple Live</h3>
-          <p class="project-card__description">
-            A focused Google Meet and Zoom-inspired room experience with host-controlled access, quick invitations, and a calm pre-join flow.
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>WebRTC</li>
-            <li>JavaScript</li>
-            <li>Responsive UI</li>
-          </ul>
-          <a href="https://simplelive.onrender.com/" class="project-card__link" target="_blank" rel="noopener">Open Simple Live</a>
-        </div>
-      </div>
-      <div class="row project-card project-card--aspire" data-portfolio-tag="saas">
-        <div class="col-md-6 col-lg-5 project-card__img project-card__img--aspire" aria-hidden="true">
-          <div class="aspire-preview">
-            <div class="aspire-preview__nav">
-              <span class="aspire-preview__brand">Aspire Academy</span>
-              <span>About Aspire</span>
-              <span>Sign In</span>
-            </div>
-            <div class="aspire-preview__hero">
-              <span>A-Level &amp; GCSE Question Banks</span>
-              <strong>Master Every Subject.<br>Ace Every Exam.</strong>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">EdTech Platform</span>
-          <h3 class="project-card__title">Aspire Learning</h3>
-          <p class="project-card__description">
-            Aspire Learning helps students prepare with exam-board aligned question banks, instant marking, and progress tracking.
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>Education</li>
-            <li>Question Bank</li>
-            <li>Progress Tracking</li>
-          </ul>
-          <a href="https://aspirelearning.uk" class="project-card__link" target="_blank" rel="noopener">Aspire Learning</a>
-        </div>
-      </div>
-      <div class="row project-card" data-portfolio-tag="saas">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/ezycourse/ezy.png" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Featured SaaS</span>
-          <h3 class="project-card__title">Ezycourse - One platform to build and sell anything </h3>
-          <p class="project-card__description">
-            During my tenure at Appifylab, I played a pivotal role by making substantial contributions to a wide array
-            of modules within Ezycourse. These contributions underscored my adeptness in handling both front-end and
-            back-end development aspects of the platform, showcasing my comprehensive expertise.Build your courses and
-            bundle courses smoothly and easily using our built-in course builder.
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>Nextjs</li>
-            <li>Mysql</li>
-            <li>AdonisJS</li>
-          </ul>
-          <a href="https://ezycourse.com/" class="project-card__link">Ezycourse - One platform to build and sell
-            anything</a>
-        </div>
-      </div>
-      <div class="row project-card" data-portfolio-tag="saas">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/tenrol/ten3.png" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">HR Tech</span>
-          <h3 class="project-card__title">Tenrol - The future of hiring </h3>
-          <p class="project-card__description">
-            The overall aim of management software is to hire employees and including interview process and review
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>VueJS</li>
-            <li>Laravel</li>
-          </ul>
-          <a href="https://tenrol.com/" class="project-card__link">Tenrol - The future of hiring</a>
-        </div>
-      </div>
-      <div class="row project-card" data-portfolio-tag="tools">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/imageeditor/mainimg.JPG" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Productivity Tool</span>
-          <h3 class="project-card__title">Easy Image Editor</h3>
-          <p class="project-card__description">
-            <b>Upload Image:</b> Choose an image file to edit. <br>
-            <b>Apply Filters:</b> Adjust filters like brightness and saturation using intuitive controls. <br>
-            <b>Edit & Save:</b> Rotate, flip, and preview changes before saving the edited image.
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>Angular</li>
-            <li>Css</li>
-            <li>TypeScript</li>
-          </ul>
-          <a href="https://imageditor-tpde.vercel.app/" class="project-card__link">Easy Image Editor</a>
-        </div>
-      </div>
-      <div class="row project-card" data-portfolio-tag="tools">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/voice2text/mainimg.JPG" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">AI Experience</span>
-          <h3 class="project-card__title">Voice to Text Transform</h3>
-          <p class="project-card__description">
-            Start/Stop Voice Recognition with a clean, intuitive UI 🎙️ <br>
-            <b>Text-to-Voice Conversion:</b> Enter text and let the app speak it back! <br>
-            Modern design with interactive animations, making it user-friendly and engaging. <br>
-            Responsive layout for seamless use across devices 🌐
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>Angular</li>
-            <li>Web Speech API</li>
-            <li>TypeScript</li>
-          </ul>
-          <a href="https://angular-voice-text.vercel.app/" class="project-card__link">Voice to Text Transform</a>
-        </div>
-      </div>
-     
-      <div class="row project-card" data-portfolio-tag="tools">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/invoice/mainimg.JPG" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">Business Utility</span>
-          <h3 class="project-card__title">Invoice Maker</h3>
-          <p class="project-card__description">
-            Any kind of invoice for any kind of store can be made bu using it, its all text are editable. <br>
-            Its calculation is automated. <br>
-            After making invoice, you can download as pdf
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-          </ul>
-          <a href="https://amran-muhammad.github.io/invoice-maker/" class="project-card__link">Invoice Maker</a>
-        </div>
-      </div>
-  
-      <div class="row project-card" data-portfolio-tag="commerce">
-        <div class="col-md-6 col-lg-5 project-card__img">
-          <img class="" src="assets/img/bah1.png" alt="project-img">
-        </div>
-        <div class="col-md-6 col-lg-7 project-card__info">
-          <span class="project-card__meta">E-commerce</span>
-          <h3 class="project-card__title">Bahrain Unique</h3>
-          <p class="project-card__description">
-            Commercify is an online shop that makes shopping easy. Order online or visit one of our Hubs or Agents to
-            place your order, pick up your delivery or get any after sales service you need!
-          </p>
-          <p class="project-card__stack">Used stack:</p>
-          <ul class="tags">
-            <li>JavaScript</li>
-            <li>NodeJS</li>
-            <li>VueJS</li>
-            <li>Angular</li>
-            <li>MongoDB</li>
-            <li>MySQL</li>
-          </ul>
-          <a href="https://bahrainunique.com/" class="project-card__link">Bahrain Unique</a>
-        </div>
-      </div>
-
-     
-   
-
-    </div>
-  </section>
-  <!--Portfolio-->
-
-  <section class="container section">
+  <!--Contact-->
+  <section id="contact" class="container section">
     <div class="contact-cta">
-      <div>
-        <p class="contact-cta__eyebrow">Let’s build reliable products</p>
-        <h2 class="section__title">Need a QA partner or product engineer?_</h2>
+      <div class="contact-cta__copy">
+        <p class="contact-cta__eyebrow" data-slot="contact-eyebrow"><!--content:contact-eyebrow-->Let’s build reliable products<!--/content:contact-eyebrow--></p>
+        <h2 class="section__title" data-slot="contact-heading"><!--content:contact-heading-->Need a QA partner or product engineer?_<!--/content:contact-heading--></h2>
+        <p class="section__description" data-slot="contact-intro"><!--content:contact-intro-->Send me a message here, or reach me directly by email or phone.<!--/content:contact-intro--></p>
+        <div class="contact-cta__actions" data-slot="contact-actions"><!--content:contact-actions--><a href="mailto:amran8258@gmail.com" class="btn btn-secondary">Email Me</a><a href="tel:+8801303424012" class="btn btn-secondary">Call Now</a><!--/content:contact-actions--></div>
       </div>
-      <div class="contact-cta__actions">
-        <a href="mailto:amran8258@gmail.com" class="btn btn-primary">Email Me</a>
-        <a href="tel:8801303424012" class="btn btn-secondary">Call Now</a>
-      </div>
+      <form class="contact-form" id="contactForm">
+        <label for="contactName">Your name</label>
+        <input id="contactName" name="from_name" type="text" autocomplete="name" maxlength="80" required>
+        <label for="contactEmail">Your email</label>
+        <input id="contactEmail" name="email" type="email" autocomplete="email" maxlength="120" required>
+        <label for="contactSubject">Subject</label>
+        <input id="contactSubject" name="subject" type="text" maxlength="120" required>
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" name="message" rows="5" maxlength="3000" required></textarea>
+        <div class="contact-form__trap" aria-hidden="true">
+          <label for="contactWebsite">Leave this empty</label>
+          <input id="contactWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="contact-form__status" id="contactStatus" role="status"></p>
+      </form>
     </div>
   </section>
+  <!--Contact-->
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="footerYear">2026</span> <span data-slot="footer-name"><!--content:footer-name-->Amran Muhammad<!--/content:footer-name--></span></p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 
   <script src="assets/js/jquery-2.2.4.min.js"></script>
   <script src="assets/js/preferences.js"></script>
-  <script src="assets/js/popper.min.js"></script>
-  <script src="assets/js/bootstrap.min.js"></script>
   <script src="assets/js/menu.js"></script>
   <script src="assets/js/jquery.waypoints.js"></script>
-  <script src="assets/js/progress-list.js"></script>
   <script src="assets/js/section.js"></script>
   <script src="assets/js/portfolio-filter.js"></script>
-  <script src="assets/js/slider-carousel.js"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/home.js"></script>
   <script src="assets/js/mobile-menu.js"></script>
-  <script src="assets/js/contacts.js"></script>
-  <script src="assets/js/mbclicker.min.js"></script>
-  <script src="assets/js/site-btn.js"></script>
-  <script src="assets/js/style-switcher.js"></script>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-139591409-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag('js', new Date());
-
-    gtag('config', 'UA-139591409-1');
-  </script>
-
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-  </script>
-  <script type="text/javascript">
-    (function () {
-      emailjs.init({
-        publicKey: "staqd5piY2DZTsscG",
-      });
-    })();
-  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="assets/js/contacts.js" defer></script>
 
 </body>
 

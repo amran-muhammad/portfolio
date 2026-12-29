@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quality dashboard | Amran Muhammad</title>
+  <meta name="description" content="Latest Playwright test results and Lighthouse scores for this portfolio, updated by GitHub Actions.">
+  <link rel="canonical" href="https://amran-muhammad.github.io/portfolio/quality.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amran-muhammad.github.io/portfolio/quality.html">
+  <meta property="og:title" content="Quality dashboard | Amran Muhammad">
+  <meta property="og:description" content="Latest Playwright test results and Lighthouse scores for this portfolio, updated by GitHub Actions.">
+  <meta property="og:image" content="https://amran-muhammad.github.io/portfolio/assets/img/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('site-theme') || 'dark');
+    } catch (error) { /* Storage is blocked, so the dark theme stays. */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/color.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <link rel="stylesheet" href="assets/css/lab.css">
+</head>
+<body>
+  <nav class="lab-nav" aria-label="Main">
+    <div class="container">
+      <a href="index.html">← Portfolio</a>
+      <span class="lab-nav__pages"><a href="quality.html" aria-current="page">Quality dashboard</a><a href="break.html">Break this page</a></span>
+      <button class="preference-button theme-toggle" type="button"><i aria-hidden="true"></i></button>
+    </div>
+  </nav>
+
+  <main class="container lab">
+    <h1 class="lab__title">Quality dashboard</h1>
+    <p class="lab__intro">The latest automated test results and Lighthouse scores for this website. GitHub Actions updates them after every change.</p>
+    <p class="lab__note" id="source" role="status">Loading the latest results...</p>
+
+    <div id="report" hidden>
+      <section aria-labelledby="testsTitle">
+        <h2 id="testsTitle">Playwright tests</h2>
+        <dl class="tiles" id="tiles"></dl>
+      </section>
+
+      <section aria-labelledby="scoresTitle">
+        <h2 id="scoresTitle">Lighthouse scores</h2>
+        <p class="lab__hint">Home page, simulated mobile phone, out of 100. Scores move a little between runs.</p>
+        <div class="scores" id="scores"></div>
+      </section>
+
+      <section aria-labelledby="historyTitle">
+        <h2 id="historyTitle">Recent runs</h2>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Recent runs table">
+          <table>
+            <thead><tr><th scope="col">Date</th><th scope="col">Result</th><th scope="col">Passed</th><th scope="col">Failed</th><th scope="col">Run time</th><th scope="col">Performance</th></tr></thead>
+            <tbody id="history"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="listTitle">
+        <h2 id="listTitle">Every test in this run</h2>
+        <div class="table-scroll table-scroll--tall" tabindex="0" role="region" aria-label="Test results table">
+          <table>
+            <thead><tr><th scope="col">Result</th><th scope="col">Test</th><th scope="col">Device</th><th scope="col">Time</th></tr></thead>
+            <tbody id="tests"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Amran Muhammad</p>
+      <a href="index.html#contact">Contact me</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/quality.js"></script>
+</body>
+</html>

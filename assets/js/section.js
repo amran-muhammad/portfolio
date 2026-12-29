@@ -1,12 +1,5 @@
 'use strict';
 
-var portfolioSection = document.getElementById('portfolio');
-var pageHeader = document.querySelector('header');
-
-if (portfolioSection && pageHeader) {
-    pageHeader.insertAdjacentElement('afterend', portfolioSection);
-}
-
 //Animate headers of .section
 var hideHeader = function(header) {
     header.css('text-indent', '-9999px');
@@ -20,9 +13,15 @@ var animateHeader = function(header, text) {
     //clear header text
     header.text("");
     //and animate it
+    var shown = "";
     var nextAnimationStep = function() {
+        // New content or another language arrived, and it is already complete.
+        if (header.text() !== shown) {
+            return;
+        }
         if (text.length > 0) {
-            header.text(header.text() + text.substr(0,1));
+            shown += text.substr(0,1);
+            header.text(shown);
             text = text.substr(1);
             setTimeout(nextAnimationStep, 100);
         }
