@@ -4,17 +4,17 @@
     var root = document.documentElement;
     var translations = {
         'Portfolio': 'পোর্টফোলিও',
-        'Hello': 'পরিচিতি',
+        'About': 'পরিচিতি',
         'Resume': 'জীবনবৃত্তান্ত',
         'Contact': 'যোগাযোগ',
-        'Software QA Engineer': 'সফটওয়্যার কিউএ ইঞ্জিনিয়ার',
+        'Senior QA Automation Engineer with a full-stack background': 'ফুল-স্ট্যাক অভিজ্ঞতাসম্পন্ন সিনিয়র কিউএ অটোমেশন ইঞ্জিনিয়ার',
         'Automation': 'অটোমেশন',
         'Full-stack': 'ফুল-স্ট্যাক',
         'Available for high-impact projects': 'গুরুত্বপূর্ণ প্রকল্পের জন্য উপলব্ধ',
         'Phone:': 'ফোন:',
         'Email:': 'ইমেইল:',
-        'Address:': 'ঠিকানা:',
-        '410/1 Jahanara Monjil, Bagbari, Sylhet 3100, Bangladesh': '৪১০/১ জাহানারা মঞ্জিল, বাগবাড়ি, সিলেট ৩১০০, বাংলাদেশ',
+        'Location:': 'অবস্থান:',
+        'Sylhet, Bangladesh': 'সিলেট, বাংলাদেশ',
         'Download CV': 'সিভি ডাউনলোড',
         'View Projects': 'প্রকল্প দেখুন',
         'Let’s Talk': 'কথা বলি',
@@ -38,9 +38,9 @@
         'Jan 2015 - Dec 2018': 'জানুয়ারি ২০১৫ - ডিসেম্বর ২০১৮',
         'July 2012 - June 2014': 'জুলাই ২০১২ - জুন ২০১৪',
         'Jan 2007 - Jan 2011': 'জানুয়ারি ২০০৭ - জানুয়ারি ২০১১',
-        'Bachelor Computer Science & Engineering': 'কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিংয়ে স্নাতক',
+        'Bachelor of Science in Computer Science & Engineering': 'কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিংয়ে স্নাতক',
         'employment': 'কর্মজীবন',
-        'November 2025 - Running': 'নভেম্বর ২০২৫ - বর্তমান',
+        'November 2025 - Present': 'নভেম্বর ২০২৫ - বর্তমান',
         'Senior Software QA Engineer': 'সিনিয়র সফটওয়্যার কিউএ ইঞ্জিনিয়ার',
         'I serve as a Senior Software QA Engineer at Appifylab, where I am instrumental in guaranteeing the quality, performance, and reliability of our flagship no-code LMS platform, EzyCourse, and other key SaaS products.': 'AppifyLab-এ সিনিয়র সফটওয়্যার কিউএ ইঞ্জিনিয়ার হিসেবে আমি আমাদের প্রধান নো-কোড LMS প্ল্যাটফর্ম EzyCourse এবং অন্যান্য SaaS পণ্যের মান, কার্যক্ষমতা ও নির্ভরযোগ্যতা নিশ্চিত করি।',
         'My primary focus is on designing, implementing, and maintaining robust automated testing solutions using Playwright. I leverage this modern framework to conduct extensive end-to-end, cross-browser, and API testing, integrating these reliable checks directly into our CI/CD pipelines to ensure swift and confident deployments.': 'Playwright ব্যবহার করে শক্তিশালী স্বয়ংক্রিয় টেস্টিং সমাধান ডিজাইন, বাস্তবায়ন ও রক্ষণাবেক্ষণ আমার প্রধান কাজ। দ্রুত ও আত্মবিশ্বাসী ডেপ্লয়মেন্ট নিশ্চিত করতে E2E, ক্রস-ব্রাউজার ও API পরীক্ষা সরাসরি CI/CD পাইপলাইনে যুক্ত করি।',
@@ -56,7 +56,7 @@
         'I led and evaluated software from Lehoa IT, supervising Vue, Nuxt, and Express.js web app development. Upholding top-tier quality, performance, and user experience remained my priority throughout.': 'Lehoa IT-এর সফটওয়্যার কার্যক্রমে নেতৃত্ব ও মূল্যায়ন করেছি এবং Vue, Nuxt ও Express.js ওয়েব অ্যাপ ডেভেলপমেন্ট তত্ত্বাবধান করেছি। মান, কার্যক্ষমতা ও ব্যবহারকারীর অভিজ্ঞতা ছিল সর্বোচ্চ অগ্রাধিকার।',
         'August 2021 - February 2023': 'আগস্ট ২০২১ - ফেব্রুয়ারি ২০২৩',
         'System Developer': 'সিস্টেম ডেভেলপার',
-        'I developed websites with Laravel, Vue, and utilized ERPNEXT for HRMS. Proficient in Python, JavaScript, jQuery, HTML, CSS, and SCSS, I created SASS-based apps and coded customer front-end applications. Additionally, I oversaw hosting, server setups for domains, and configured cloud platforms, including AWS services like LightSail, EC2, S3, SES, and Route 53.': 'Laravel ও Vue দিয়ে ওয়েবসাইট তৈরি এবং HRMS-এর জন্য ERPNEXT ব্যবহার করেছি। Python, JavaScript, jQuery, HTML, CSS ও SCSS দিয়ে SaaS অ্যাপ ও গ্রাহকমুখী ফ্রন্টএন্ড তৈরি করেছি। হোস্টিং, ডোমেইন সার্ভার এবং LightSail, EC2, S3, SES ও Route 53-সহ AWS সেবা কনফিগার করেছি।',
+        'I developed websites with Laravel, Vue, and utilized ERPNEXT for HRMS. Proficient in Python, JavaScript, jQuery, HTML, CSS, and SCSS, I created SaaS-based apps and coded customer front-end applications. Additionally, I oversaw hosting, server setups for domains, and configured cloud platforms, including AWS services like LightSail, EC2, S3, SES, and Route 53.': 'Laravel ও Vue দিয়ে ওয়েবসাইট তৈরি এবং HRMS-এর জন্য ERPNEXT ব্যবহার করেছি। Python, JavaScript, jQuery, HTML, CSS ও SCSS দিয়ে SaaS অ্যাপ ও গ্রাহকমুখী ফ্রন্টএন্ড তৈরি করেছি। হোস্টিং, ডোমেইন সার্ভার এবং LightSail, EC2, S3, SES ও Route 53-সহ AWS সেবা কনফিগার করেছি।',
         'Sept 2020 - July 2021': 'সেপ্টেম্বর ২০২০ - জুলাই ২০২১',
         'Software Developer': 'সফটওয়্যার ডেভেলপার',
         'I built strong web apps with Angular, Node.js, and Express.js, integrating secure payment methods for smooth transactions and ensuring efficient, user-friendly solutions.': 'Angular, Node.js ও Express.js দিয়ে শক্তিশালী ওয়েব অ্যাপ তৈরি করেছি এবং নির্বিঘ্ন লেনদেনের জন্য নিরাপদ পেমেন্ট ব্যবস্থা যুক্ত করেছি।',
@@ -64,9 +64,9 @@
         'Software Engineer': 'সফটওয়্যার ইঞ্জিনিয়ার',
         'I engaged in both front-end and back-end development, demonstrating proficiency across programming languages, frameworks, and databases. I ensured the smooth integration of components, resulting in dynamic web solutions.': 'ফ্রন্টএন্ড ও ব্যাকএন্ড উভয় ডেভেলপমেন্টে কাজ করেছি এবং বিভিন্ন প্রোগ্রামিং ভাষা, ফ্রেমওয়ার্ক ও ডেটাবেজ ব্যবহার করেছি। কম্পোনেন্টগুলোর নির্বিঘ্ন সমন্বয়ের মাধ্যমে গতিশীল ওয়েব সমাধান তৈরি করেছি।',
         'Professional skills': 'পেশাগত দক্ষতা',
-        'Product marketplace · 10 live builds': 'প্রোডাক্ট মার্কেটপ্লেস · ১০টি লাইভ প্রজেক্ট',
-        'Choose what your business needs_': 'আপনার ব্যবসার প্রয়োজনীয় সমাধান বেছে নিন_',
-        'Explore production-ready ideas across SaaS, commerce, and business tools. Every project is available to try, and every solution can be adapted to your workflow.': 'SaaS, কমার্স ও ব্যবসায়িক টুলের প্রোডাকশন-রেডি ধারণা দেখুন। প্রতিটি প্রকল্প ব্যবহার করে দেখা যায় এবং আপনার কাজের ধরন অনুযায়ী মানিয়ে নেওয়া যায়।',
+        'Selected work · 10 live projects': 'নির্বাচিত কাজ · ১০টি লাইভ প্রজেক্ট',
+        'Projects I have built_': 'আমার তৈরি প্রজেক্ট_',
+        'SaaS platforms, business tools and web experiences I have built or contributed to. Every project is live, so you can try it yourself.': 'আমার তৈরি বা অবদান রাখা SaaS প্ল্যাটফর্ম, ব্যবসায়িক টুল ও ওয়েব প্রজেক্ট। প্রতিটি প্রজেক্ট লাইভ, তাই নিজেই ব্যবহার করে দেখতে পারেন।',
         'Have a project in mind?': 'নতুন প্রকল্পের পরিকল্পনা আছে?',
         'Request a custom build': 'কাস্টম প্রজেক্টের অনুরোধ করুন',
         'All': 'সব',
@@ -95,7 +95,7 @@
         '● room open': '● রুম চালু',
         'Open the room.': 'রুম চালু করুন।',
         'Choose who enters.': 'কে প্রবেশ করবে বেছে নিন।',
-        'A focused Google Meet and Zoom-inspired room experience with host-controlled access, quick invitations, and a calm pre-join flow.': 'Google Meet ও Zoom-অনুপ্রাণিত ভিডিও রুম, যেখানে হোস্ট-নিয়ন্ত্রিত প্রবেশ, দ্রুত আমন্ত্রণ এবং সহজ প্রি-জয়েন অভিজ্ঞতা রয়েছে।',
+        'Video rooms where the host approves every guest. It runs on free hosting, so the first load can take a minute.': 'ভিডিও রুম, যেখানে হোস্ট প্রতিটি অতিথিকে অনুমোদন দেন। ফ্রি হোস্টিংয়ে চলে, তাই প্রথমবার লোড হতে এক মিনিট লাগতে পারে।',
         'EdTech Platform': 'এডটেক প্ল্যাটফর্ম',
         'About Aspire': 'Aspire সম্পর্কে',
         'Sign In': 'সাইন ইন',
@@ -108,10 +108,10 @@
         'Progress Tracking': 'অগ্রগতি ট্র্যাকিং',
         'Featured SaaS': 'ফিচার্ড SaaS',
         'Ezycourse - One platform to build and sell anything': 'EzyCourse - তৈরি ও বিক্রির পূর্ণাঙ্গ প্ল্যাটফর্ম',
-        'During my tenure at Appifylab, I played a pivotal role by making substantial contributions to a wide array of modules within Ezycourse. These contributions underscored my adeptness in handling both front-end and back-end development aspects of the platform, showcasing my comprehensive expertise.Build your courses and bundle courses smoothly and easily using our built-in course builder.': 'AppifyLab-এ কাজের সময় EzyCourse-এর বিভিন্ন মডিউলে গুরুত্বপূর্ণ অবদান রেখেছি। প্ল্যাটফর্মটির ফ্রন্টএন্ড ও ব্যাকএন্ড উভয় দিকেই কাজ করেছি এবং বিল্ট-ইন কোর্স বিল্ডারের মাধ্যমে সহজে কোর্স ও কোর্স বান্ডল তৈরির অভিজ্ঞতা উন্নত করেছি।',
+        'An all-in-one platform for building and selling online courses. I contributed front-end and back-end work across many of its modules, and now lead its quality engineering.': 'অনলাইন কোর্স তৈরি ও বিক্রির পূর্ণাঙ্গ প্ল্যাটফর্ম। এর বহু মডিউলে ফ্রন্টএন্ড ও ব্যাকএন্ডে কাজ করেছি এবং এখন এর কোয়ালিটি ইঞ্জিনিয়ারিংয়ে নেতৃত্ব দিচ্ছি।',
         'HR Tech': 'এইচআর টেক',
         'Tenrol - The future of hiring': 'Tenrol - নিয়োগের ভবিষ্যৎ',
-        'The overall aim of management software is to hire employees and including interview process and review': 'এই ম্যানেজমেন্ট সফটওয়্যার কর্মী নিয়োগ, সাক্ষাৎকার প্রক্রিয়া ও মূল্যায়ন সহজ করে।',
+        'Hiring software that helps companies recruit employees, run interviews and review candidates.': 'এই ম্যানেজমেন্ট সফটওয়্যার কর্মী নিয়োগ, সাক্ষাৎকার প্রক্রিয়া ও মূল্যায়ন সহজ করে।',
         'Productivity Tool': 'প্রোডাক্টিভিটি টুল',
         'Upload Image:': 'ছবি আপলোড:',
         'Choose an image file to edit.': 'সম্পাদনার জন্য একটি ছবি বেছে নিন।',
@@ -119,23 +119,49 @@
         'Adjust filters like brightness and saturation using intuitive controls.': 'সহজ কন্ট্রোল দিয়ে উজ্জ্বলতা ও স্যাচুরেশনের মতো ফিল্টার ঠিক করুন।',
         'Edit & Save:': 'সম্পাদনা ও সংরক্ষণ:',
         'Rotate, flip, and preview changes before saving the edited image.': 'সম্পাদিত ছবি সংরক্ষণের আগে ঘোরান, ফ্লিপ করুন ও পরিবর্তন দেখুন।',
-        'AI Experience': 'এআই এক্সপেরিয়েন্স',
+        'Voice Tool': 'ভয়েস টুল',
         'Start/Stop Voice Recognition with a clean, intuitive UI 🎙️': 'সহজ ইন্টারফেসে ভয়েস শনাক্তকরণ শুরু বা বন্ধ করুন 🎙️',
         'Text-to-Voice Conversion:': 'টেক্সট-টু-ভয়েস রূপান্তর:',
         'Enter text and let the app speak it back!': 'লেখা দিন এবং অ্যাপকে সেটি পড়ে শোনাতে দিন!',
         'Modern design with interactive animations, making it user-friendly and engaging.': 'ইন্টারঅ্যাকটিভ অ্যানিমেশনসহ আধুনিক ও ব্যবহারবান্ধব ডিজাইন।',
         'Responsive layout for seamless use across devices 🌐': 'সব ডিভাইসে নির্বিঘ্ন ব্যবহারের জন্য রেসপনসিভ লেআউট 🌐',
         'Business Utility': 'ব্যবসায়িক ইউটিলিটি',
-        'Any kind of invoice for any kind of store can be made bu using it, its all text are editable.': 'যেকোনো ধরনের দোকানের জন্য সম্পাদনাযোগ্য ইনভয়েস তৈরি করা যায়।',
-        'Its calculation is automated.': 'হিসাব স্বয়ংক্রিয়ভাবে সম্পন্ন হয়।',
-        'After making invoice, you can download as pdf': 'ইনভয়েস তৈরির পর PDF হিসেবে ডাউনলোড করা যায়।',
+        'Create an invoice for any kind of store, with fully editable text.': 'যেকোনো ধরনের দোকানের জন্য সম্পাদনাযোগ্য ইনভয়েস তৈরি করা যায়।',
+        'Totals are calculated automatically.': 'হিসাব স্বয়ংক্রিয়ভাবে সম্পন্ন হয়।',
+        'Download the finished invoice as a PDF.': 'ইনভয়েস তৈরির পর PDF হিসেবে ডাউনলোড করা যায়।',
         'E-commerce': 'ই-কমার্স',
-        'Commercify is an online shop that makes shopping easy. Order online or visit one of our Hubs or Agents to place your order, pick up your delivery or get any after sales service you need!': 'Commercify একটি অনলাইন শপ যা কেনাকাটা সহজ করে। অনলাইনে অর্ডার করুন অথবা হাব বা এজেন্টের মাধ্যমে অর্ডার, ডেলিভারি সংগ্রহ ও বিক্রয়োত্তর সেবা নিন।',
+        'An online shop for customers in Bahrain, with product categories, a wishlist, a cart and home delivery.': 'বাহরাইনের গ্রাহকদের জন্য অনলাইন শপ, যেখানে আছে পণ্যের ক্যাটাগরি, উইশলিস্ট, কার্ট ও হোম ডেলিভারি।',
         'Used stack:': 'ব্যবহৃত প্রযুক্তি:',
         'Let’s build reliable products': 'চলুন নির্ভরযোগ্য প্রোডাক্ট তৈরি করি',
         'Need a QA partner or product engineer?_': 'কিউএ পার্টনার বা প্রোডাক্ট ইঞ্জিনিয়ার প্রয়োজন?_',
         'Email Me': 'ইমেইল করুন',
-        'Call Now': 'কল করুন'
+        'Call Now': 'কল করুন',
+        'QA & testing': 'কিউএ ও টেস্টিং',
+        'Backend': 'ব্যাকএন্ড',
+        'Frontend': 'ফ্রন্টএন্ড',
+        'Databases': 'ডেটাবেস',
+        'AI integration': 'এআই ইন্টিগ্রেশন',
+        'DevOps & cloud': 'ডেভঅপস ও ক্লাউড',
+        'No projects match your search. Try another word or category.': 'কোনো প্রজেক্ট পাওয়া যায়নি। অন্য শব্দ বা বিভাগ দিয়ে চেষ্টা করুন।',
+        'QA in practice_': 'বাস্তবে কিউএ_',
+        'This website is covered by its own Playwright suite. The tests run on desktop and mobile through GitHub Actions on every push, and the results appear on the quality dashboard. You can also hunt for planted bugs in a small demo shop.': 'এই ওয়েবসাইটের নিজস্ব Playwright টেস্ট স্যুট আছে। প্রতিটি পুশে GitHub Actions-এ ডেস্কটপ ও মোবাইলে টেস্ট চলে এবং ফলাফল কোয়ালিটি ড্যাশবোর্ডে দেখা যায়। একটি ছোট ডেমো শপে লুকানো বাগও খুঁজে দেখতে পারেন।',
+        'Functional': 'ফাংশনাল',
+        'Accessibility': 'অ্যাক্সেসিবিলিটি',
+        'Reliability': 'নির্ভরযোগ্যতা',
+        'Project search and filters, language and theme switching, navigation, CV download and the contact form.': 'প্রজেক্ট সার্চ ও ফিল্টার, ভাষা ও থিম পরিবর্তন, নেভিগেশন, সিভি ডাউনলোড এবং যোগাযোগ ফর্ম।',
+        'Automated axe checks in both dark and light themes, plus keyboard control of the mobile menu.': 'ডার্ক ও লাইট উভয় থিমে স্বয়ংক্রিয় axe পরীক্ষা এবং কিবোর্ডে মোবাইল মেনু নিয়ন্ত্রণ।',
+        'Every run fails on JavaScript errors, missing files, broken images or sideways scrolling.': 'JavaScript ত্রুটি, অনুপস্থিত ফাইল, ভাঙা ছবি বা পাশাপাশি স্ক্রল থাকলে টেস্ট ব্যর্থ হয়।',
+        'View the tests': 'টেস্টগুলো দেখুন',
+        'Quality dashboard': 'কোয়ালিটি ড্যাশবোর্ড',
+        'Break this page': 'এই পেজটি ভাঙুন',
+        'QA Lab': 'কিউএ ল্যাব',
+        'Send me a message here, or reach me directly by email or phone.': 'এখানে বার্তা পাঠান, অথবা সরাসরি ইমেইল বা ফোনে যোগাযোগ করুন।',
+        'Your name': 'আপনার নাম',
+        'Your email': 'আপনার ইমেইল',
+        'Subject': 'বিষয়',
+        'Message': 'বার্তা',
+        'Send message': 'বার্তা পাঠান',
+        'Back to top': 'উপরে ফিরে যান'
     };
     var reverseTranslations = Object.keys(translations).reduce(function(result, source) {
         result[translations[source]] = source;
@@ -171,7 +197,7 @@
         root.lang = language;
         root.style.setProperty('--live-label', language === 'bn' ? '"লাইভ প্রোডাক্ট"' : '"Live product"');
         root.style.setProperty('--live-action', language === 'bn' ? '"লাইভ প্রোডাক্ট দেখুন  ↗"' : '"View live product  ↗"');
-        document.title = language === 'bn' ? 'আমরান মুহাম্মদ | সফটওয়্যার ইঞ্জিনিয়ার' : 'Amran Muhammad | Software Engineer';
+        document.title = language === 'bn' ? 'আমরান মুহাম্মদ | সিনিয়র কিউএ অটোমেশন ইঞ্জিনিয়ার' : 'Amran Muhammad | Senior QA Automation Engineer';
         $('#projectSearch').attr('placeholder', language === 'bn' ? 'প্রকল্প বা প্রযুক্তি খুঁজুন' : 'Search projects or technology');
         $('.language-toggle__label').text(language === 'bn' ? 'EN' : 'বাংলা');
         $('.language-toggle').attr('aria-label', language === 'bn' ? 'ইংরেজিতে দেখুন' : 'বাংলায় দেখুন');
@@ -179,6 +205,7 @@
         $('.portfolio-menu').attr('aria-label', language === 'bn' ? 'প্রকল্পের বিভাগ' : 'Project categories');
         $('.site-preferences').attr('aria-label', language === 'bn' ? 'প্রদর্শন পছন্দ' : 'Display preferences');
         $('.menu__mobile-button').attr('aria-label', language === 'bn' ? 'মেনু খুলুন' : 'Open menu');
+        $('.mobile-menu__close').attr('aria-label', language === 'bn' ? 'মেনু বন্ধ করুন' : 'Close menu');
         localStorage.setItem('site-language', language);
         setTheme(root.getAttribute('data-theme') || 'dark');
     }

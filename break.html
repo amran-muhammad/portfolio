@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Break this page | Amran Muhammad</title>
+  <meta name="description" content="A small shop with six planted bugs. Find them, then see the Playwright test that catches each one.">
+  <link rel="canonical" href="https://amran-muhammad.github.io/portfolio/break.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amran-muhammad.github.io/portfolio/break.html">
+  <meta property="og:title" content="Break this page | Amran Muhammad">
+  <meta property="og:description" content="A small shop with six planted bugs. Find them, then see the Playwright test that catches each one.">
+  <meta property="og:image" content="https://amran-muhammad.github.io/portfolio/assets/img/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('site-theme') || 'dark');
+    } catch (error) { /* Storage is blocked, so the dark theme stays. */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/color.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <link rel="stylesheet" href="assets/css/lab.css">
+</head>
+<body>
+  <nav class="lab-nav" aria-label="Main">
+    <div class="container">
+      <a href="index.html">← Portfolio</a>
+      <span class="lab-nav__pages"><a href="quality.html">Quality dashboard</a><a href="break.html" aria-current="page">Break this page</a></span>
+      <button class="preference-button theme-toggle" type="button"><i aria-hidden="true"></i></button>
+    </div>
+  </nav>
+
+  <main class="container lab">
+    <h1 class="lab__title">Break this page</h1>
+    <p class="lab__intro" id="intro">This small shop has six planted bugs. Use it, abuse it, and see how many you can trigger. Each bug you find shows the Playwright test that catches it.</p>
+    <p class="lab__note" id="found" role="status"></p>
+
+    <div class="shop-layout">
+      <section class="panel" aria-labelledby="cartTitle">
+        <h2 id="cartTitle" tabindex="-1">Your cart (<span data-testid="cart-count" id="cartCount"></span>)</h2>
+        <p class="lab__hint">Free shipping on orders of $50 or more. Coupon: SAVE10 takes 10% off once.</p>
+        <ul class="cart" id="cart"></ul>
+
+        <form class="inline-form" id="couponForm">
+          <label for="coupon">Coupon code</label>
+          <input id="coupon" type="text" autocomplete="off">
+          <button class="btn btn-secondary" type="submit">Apply</button>
+        </form>
+        <p class="shop-message" id="couponMessage" role="status"></p>
+
+        <dl class="totals">
+          <dt>Subtotal</dt><dd data-testid="subtotal" id="subtotal"></dd>
+          <dt>Discount</dt><dd data-testid="discount" id="discount"></dd>
+          <dt>Shipping</dt><dd data-testid="shipping" id="shipping"></dd>
+          <dt class="totals__main">Total</dt><dd class="totals__main" data-testid="total" id="total"></dd>
+        </dl>
+
+        <form class="inline-form" id="orderForm" novalidate>
+          <label for="email">Email for the receipt</label>
+          <input id="email" type="email" autocomplete="off" aria-describedby="orderMessage">
+          <button class="btn btn-primary" type="submit" id="orderButton">Place order</button>
+        </form>
+        <p class="shop-message" id="orderMessage" role="status"></p>
+        <ul class="orders" data-testid="orders" id="orders" aria-label="Orders placed"></ul>
+        <p class="lab__hint">This is a demo. Nothing is sold, and nothing you type leaves your browser.</p>
+      </section>
+
+      <section class="panel" id="hunt" aria-labelledby="huntTitle">
+        <h2 id="huntTitle">Bug hunt</h2>
+        <ol class="bugs" id="bugs"></ol>
+        <div class="qa-actions">
+          <button class="btn btn-secondary" type="button" id="reveal">Show all answers</button>
+          <button class="btn btn-secondary" type="button" id="restart">Start again</button>
+        </div>
+      </section>
+    </div>
+    <p class="lab__intro"><a class="lab__link" id="modeLink" href="break.html?fixed=1">Try the fixed version of the shop</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Amran Muhammad</p>
+      <a href="index.html#contact">Contact me</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/break.js"></script>
+</body>
+</html>

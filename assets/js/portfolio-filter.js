@@ -19,6 +19,7 @@ function filterProjects() {
     });
 
     $('#projectCount').text(visibleCount);
+    $('#projectEmpty').prop('hidden', visibleCount > 0);
 }
 
 $('.portfolio-menu').on('click', 'button', function() {
