@@ -67,6 +67,17 @@ test('visitors see the starting content', async () => {
   }
 });
 
+test('the home page content has every published item, and no drafts or private data', async () => {
+  const content = await ok(visitor.rpc('get_site_content', {}, { get: true }));
+  assert.deepEqual(['social_links', 'strengths', 'skill_categories', 'project_categories', 'projects', 'experiences', 'education', 'certifications', 'testimonials', 'blog_posts'].map((key) => content[key].length),
+    [4, 4, 6, 4, 10, 7, 3, 0, 0, 0]);
+  assert.equal(content.skill_categories.flatMap((group) => group.skills).length, 37);
+  // An admin sees drafts in the tables, but the home page never includes them.
+  assert.equal((await ok(admin.from('projects').select('id').eq('slug', 'draft'))).length, 1);
+  assert.deepEqual(await ok(admin.rpc('get_site_content')), content);
+  assert.ok(!('contact_messages' in content) && !JSON.stringify(content).includes('is_published'));
+});
+
 test('every public table has row level security', () => {
   assert.equal(sql("select string_agg(relname, ',') from pg_class where relnamespace = 'public'::regnamespace and relkind in ('r', 'p') and not relrowsecurity"), '');
 });

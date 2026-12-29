@@ -1,0 +1,738 @@
+{
+ "profile": {
+  "name": "Amran Muhammad",
+  "about": "I am a Senior Software QA Engineer at Appifylab, leveraging my background as a Full-Stack Web Developer to bring a unique, comprehensive perspective to quality assurance.\n\nI specialize in designing, architecting, and implementing robust automated testing solutions for high-traffic SaaS products like EzyCourse. Utilizing Playwright, I create intuitive, responsive, and reliable automated tests for E2E, cross-browser, and API functionality, integrating them into our CI/CD pipeline.\n\nMy development experience allows me to proactively identify architectural risks and potential defects early in the SDLC, write exceptionally clean and testable automation code, and collaborate deeply with engineering teams. I champion modern development and testing practices, continuously mentor junior team members, and am dedicated to ensuring the deployment of scalable, high-quality, and reliable web solutions from concept to production.",
+  "email": "amran8258@gmail.com",
+  "intro": null,
+  "phone": "+880 1303-424012",
+  "title": "Senior QA Automation Engineer with a full-stack background",
+  "badges": [
+   "Playwright",
+   "Automation",
+   "Full-stack"
+  ],
+  "name_bn": null,
+  "about_bn": "আমি AppifyLab-এ সিনিয়র সফটওয়্যার কিউএ ইঞ্জিনিয়ার। ফুল-স্ট্যাক ওয়েব ডেভেলপার হিসেবে আমার অভিজ্ঞতা মান নিশ্চিতকরণে একটি স্বতন্ত্র ও সামগ্রিক দৃষ্টিভঙ্গি এনে দেয়।\n\nEzyCourse-এর মতো উচ্চ ট্রাফিক SaaS পণ্যের জন্য শক্তিশালী স্বয়ংক্রিয় টেস্টিং সমাধান ডিজাইন, আর্কিটেকচার ও বাস্তবায়নে আমি বিশেষজ্ঞ। Playwright ব্যবহার করে E2E, ক্রস-ব্রাউজার ও API-এর নির্ভরযোগ্য স্বয়ংক্রিয় পরীক্ষা তৈরি করি এবং সেগুলো CI/CD পাইপলাইনে যুক্ত করি।\n\nআমার ডেভেলপমেন্ট অভিজ্ঞতা SDLC-এর শুরুতেই আর্কিটেকচারগত ঝুঁকি ও সম্ভাব্য ত্রুটি শনাক্ত করতে, পরিচ্ছন্ন ও পরীক্ষাযোগ্য অটোমেশন কোড লিখতে এবং ইঞ্জিনিয়ারিং দলের সঙ্গে গভীরভাবে কাজ করতে সাহায্য করে। আধুনিক ডেভেলপমেন্ট ও টেস্টিং চর্চা, জুনিয়রদের মেন্টরিং এবং ধারণা থেকে প্রোডাকশন পর্যন্ত মানসম্মত ও নির্ভরযোগ্য সমাধান নিশ্চিত করাই আমার লক্ষ্য।",
+  "intro_bn": null,
+  "location": "Sylhet, Bangladesh",
+  "title_bn": "ফুল-স্ট্যাক অভিজ্ঞতাসম্পন্ন সিনিয়র কিউএ অটোমেশন ইঞ্জিনিয়ার",
+  "badges_bn": [
+   "Playwright",
+   "অটোমেশন",
+   "ফুল-স্ট্যাক"
+  ],
+  "background": "Experienced in all phases of the Software Development and Quality Assurance Lifecycle (SDLC/SQALC), including planning, automated testing, debugging, and continuous integration. I specialize in designing and implementing innovative, tailored quality solutions—from comprehensive test strategies to reliable automation frameworks using Playwright—that help businesses across various industries achieve their objectives for product reliability and performance.\n\nMy proficiency extends to advanced programming tools and frameworks, backed by a strong foundation in mathematics, algorithms, and data-processing logic. This deep technical understanding enables me to not only execute complex testing but also to proactively analyze codebase structure and build resilient, scalable automation code.",
+  "objectives": null,
+  "avatar_path": "assets/img/amran-v1234.webp",
+  "location_bn": "সিলেট, বাংলাদেশ",
+  "resume_path": "assets/MD_Amran_CV.pdf",
+  "availability": "Available for high-impact projects",
+  "background_bn": "পরিকল্পনা, স্বয়ংক্রিয় পরীক্ষা, ডিবাগিং ও কন্টিনিউয়াস ইন্টিগ্রেশনসহ সফটওয়্যার ডেভেলপমেন্ট এবং কোয়ালিটি অ্যাস্যুরেন্স লাইফসাইকেলের সব ধাপে আমার অভিজ্ঞতা রয়েছে। Playwright-ভিত্তিক নির্ভরযোগ্য অটোমেশন ফ্রেমওয়ার্ক থেকে পূর্ণাঙ্গ টেস্ট কৌশল পর্যন্ত ব্যবসার প্রয়োজন অনুযায়ী মানসম্মত সমাধান তৈরি করি।\n\nউন্নত প্রোগ্রামিং টুল ও ফ্রেমওয়ার্কের পাশাপাশি গণিত, অ্যালগরিদম এবং ডেটা প্রসেসিং লজিকে আমার শক্ত ভিত্তি রয়েছে। এই কারিগরি জ্ঞান জটিল পরীক্ষা পরিচালনা, কোডবেস বিশ্লেষণ এবং স্থিতিশীল ও স্কেলযোগ্য অটোমেশন কোড তৈরিতে সহায়তা করে।",
+  "objectives_bn": null,
+  "availability_bn": "গুরুত্বপূর্ণ প্রকল্পের জন্য উপলব্ধ"
+ },
+ "projects": [
+  {
+   "slug": "amran-tv",
+   "label": "Global Live TV",
+   "title": "Amran TV",
+   "summary": "Browse and watch live television channels from different countries with fast search, country and category filters, and an immersive full-screen player.",
+   "category": "experiences",
+   "label_bn": "বিশ্বব্যাপী লাইভ টিভি",
+   "live_url": "https://amran-muhammad.github.io/amrantv/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 10,
+   "summary_bn": "দ্রুত সার্চ, দেশ ও ক্যাটাগরি ফিল্টার এবং পূর্ণস্ক্রিন প্লেয়ারে বিভিন্ন দেশের লাইভ টেলিভিশন চ্যানেল দেখুন।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "Live Streaming",
+    "Global Channels",
+    "Responsive UI"
+   ],
+   "thumbnail_alt": "Amran TV channel list and player",
+   "thumbnail_path": "assets/img/projects/amrantv.webp",
+   "technologies_bn": [
+    "লাইভ স্ট্রিমিং",
+    "বিশ্বব্যাপী চ্যানেল",
+    "রেসপনসিভ ইউআই"
+   ],
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "reelvault",
+   "label": "Streaming Experience",
+   "title": "ReelVault",
+   "summary": "A Netflix-inspired public-domain movie library with genre browsing, featured titles, search, and a personal watchlist.",
+   "category": "experiences",
+   "label_bn": "স্ট্রিমিং এক্সপেরিয়েন্স",
+   "live_url": "https://amran-muhammad.github.io/reelvault/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 20,
+   "summary_bn": "Netflix-অনুপ্রাণিত পাবলিক-ডোমেইন মুভি লাইব্রেরি, যেখানে জঁরা ব্রাউজিং, ফিচার্ড মুভি, সার্চ ও ব্যক্তিগত ওয়াচলিস্ট রয়েছে।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "JavaScript",
+    "Movie Discovery",
+    "Responsive UI"
+   ],
+   "thumbnail_alt": "ReelVault movie library",
+   "thumbnail_path": "assets/img/projects/reelvault.webp",
+   "technologies_bn": [
+    "JavaScript",
+    "মুভি ডিসকভারি",
+    "রেসপনসিভ ইউআই"
+   ],
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "simple-live",
+   "label": "Realtime Video Room",
+   "title": "Simple Live",
+   "summary": "Video rooms where the host approves every guest. It runs on free hosting, so the first load can take a minute.",
+   "category": "experiences",
+   "label_bn": "রিয়েলটাইম ভিডিও রুম",
+   "live_url": "https://simplelive.onrender.com/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 30,
+   "summary_bn": "ভিডিও রুম, যেখানে হোস্ট প্রতিটি অতিথিকে অনুমোদন দেন। ফ্রি হোস্টিংয়ে চলে, তাই প্রথমবার লোড হতে এক মিনিট লাগতে পারে।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "WebRTC",
+    "JavaScript",
+    "Responsive UI"
+   ],
+   "thumbnail_alt": "Simple Live video room",
+   "thumbnail_path": "assets/img/projects/simple-live.webp",
+   "technologies_bn": [
+    "WebRTC",
+    "JavaScript",
+    "রেসপনসিভ ইউআই"
+   ],
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "aspire-learning",
+   "label": "EdTech Platform",
+   "title": "Aspire Learning",
+   "summary": "Aspire Learning helps students prepare with exam-board aligned question banks, instant marking, and progress tracking.",
+   "category": "saas",
+   "label_bn": "এডটেক প্ল্যাটফর্ম",
+   "live_url": "https://aspirelearning.uk",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 40,
+   "summary_bn": "Aspire Learning পরীক্ষার বোর্ড অনুযায়ী প্রশ্নব্যাংক, তাৎক্ষণিক মূল্যায়ন ও অগ্রগতি ট্র্যাকিংয়ের মাধ্যমে শিক্ষার্থীদের প্রস্তুতিতে সাহায্য করে।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "Education",
+    "Question Bank",
+    "Progress Tracking"
+   ],
+   "thumbnail_alt": "Aspire Learning home page",
+   "thumbnail_path": "assets/img/projects/aspire.webp",
+   "technologies_bn": [
+    "শিক্ষা",
+    "প্রশ্নব্যাংক",
+    "অগ্রগতি ট্র্যাকিং"
+   ],
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "ezycourse",
+   "label": "Featured SaaS",
+   "title": "Ezycourse - One platform to build and sell anything",
+   "summary": "An all-in-one platform for building and selling online courses. I contributed front-end and back-end work across many of its modules, and now lead its quality engineering.",
+   "category": "saas",
+   "label_bn": "ফিচার্ড SaaS",
+   "live_url": "https://ezycourse.com/",
+   "repo_url": null,
+   "title_bn": "EzyCourse - তৈরি ও বিক্রির পূর্ণাঙ্গ প্ল্যাটফর্ম",
+   "created_on": "2026-12-29",
+   "sort_order": 50,
+   "summary_bn": "অনলাইন কোর্স তৈরি ও বিক্রির পূর্ণাঙ্গ প্ল্যাটফর্ম। এর বহু মডিউলে ফ্রন্টএন্ড ও ব্যাকএন্ডে কাজ করেছি এবং এখন এর কোয়ালিটি ইঞ্জিনিয়ারিংয়ে নেতৃত্ব দিচ্ছি।",
+   "has_details": false,
+   "is_featured": true,
+   "technologies": [
+    "Nextjs",
+    "Mysql",
+    "AdonisJS"
+   ],
+   "thumbnail_alt": "EzyCourse home page screenshot",
+   "thumbnail_path": "assets/img/ezycourse/ezy.webp",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "tenrol",
+   "label": "HR Tech",
+   "title": "Tenrol - The future of hiring",
+   "summary": "Hiring software that helps companies recruit employees, run interviews and review candidates.",
+   "category": "saas",
+   "label_bn": "এইচআর টেক",
+   "live_url": "https://tenrol.com/",
+   "repo_url": null,
+   "title_bn": "Tenrol - নিয়োগের ভবিষ্যৎ",
+   "created_on": "2026-12-29",
+   "sort_order": 60,
+   "summary_bn": "এই ম্যানেজমেন্ট সফটওয়্যার কর্মী নিয়োগ, সাক্ষাৎকার প্রক্রিয়া ও মূল্যায়ন সহজ করে।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "VueJS",
+    "Laravel"
+   ],
+   "thumbnail_alt": "Tenrol hiring platform screenshot",
+   "thumbnail_path": "assets/img/tenrol/ten3.png",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "easy-image-editor",
+   "label": "Productivity Tool",
+   "title": "Easy Image Editor",
+   "summary": "**Upload Image:** Choose an image file to edit.\n**Apply Filters:** Adjust filters like brightness and saturation using intuitive controls.\n**Edit & Save:** Rotate, flip, and preview changes before saving the edited image.",
+   "category": "tools",
+   "label_bn": "প্রোডাক্টিভিটি টুল",
+   "live_url": "https://imageditor-tpde.vercel.app/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 70,
+   "summary_bn": "**ছবি আপলোড:** সম্পাদনার জন্য একটি ছবি বেছে নিন।\n**ফিল্টার প্রয়োগ:** সহজ কন্ট্রোল দিয়ে উজ্জ্বলতা ও স্যাচুরেশনের মতো ফিল্টার ঠিক করুন।\n**সম্পাদনা ও সংরক্ষণ:** সম্পাদিত ছবি সংরক্ষণের আগে ঘোরান, ফ্লিপ করুন ও পরিবর্তন দেখুন।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "Angular",
+    "Css",
+    "TypeScript"
+   ],
+   "thumbnail_alt": "Easy Image Editor screenshot",
+   "thumbnail_path": "assets/img/imageeditor/mainimg.JPG",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "voice-to-text-transform",
+   "label": "Voice Tool",
+   "title": "Voice to Text Transform",
+   "summary": "Start/Stop Voice Recognition with a clean, intuitive UI 🎙️\n**Text-to-Voice Conversion:** Enter text and let the app speak it back!\nModern design with interactive animations, making it user-friendly and engaging.\nResponsive layout for seamless use across devices 🌐",
+   "category": "tools",
+   "label_bn": "ভয়েস টুল",
+   "live_url": "https://angular-voice-text.vercel.app/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 80,
+   "summary_bn": "সহজ ইন্টারফেসে ভয়েস শনাক্তকরণ শুরু বা বন্ধ করুন 🎙️\n**টেক্সট-টু-ভয়েস রূপান্তর:** লেখা দিন এবং অ্যাপকে সেটি পড়ে শোনাতে দিন!\nইন্টারঅ্যাকটিভ অ্যানিমেশনসহ আধুনিক ও ব্যবহারবান্ধব ডিজাইন।\nসব ডিভাইসে নির্বিঘ্ন ব্যবহারের জন্য রেসপনসিভ লেআউট 🌐",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "Angular",
+    "Web Speech API",
+    "TypeScript"
+   ],
+   "thumbnail_alt": "Voice to Text app screenshot",
+   "thumbnail_path": "assets/img/voice2text/mainimg.JPG",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "invoice-maker",
+   "label": "Business Utility",
+   "title": "Invoice Maker",
+   "summary": "Create an invoice for any kind of store, with fully editable text.\nTotals are calculated automatically.\nDownload the finished invoice as a PDF.",
+   "category": "tools",
+   "label_bn": "ব্যবসায়িক ইউটিলিটি",
+   "live_url": "https://amran-muhammad.github.io/invoice-maker/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 90,
+   "summary_bn": "যেকোনো ধরনের দোকানের জন্য সম্পাদনাযোগ্য ইনভয়েস তৈরি করা যায়।\nহিসাব স্বয়ংক্রিয়ভাবে সম্পন্ন হয়।\nইনভয়েস তৈরির পর PDF হিসেবে ডাউনলোড করা যায়।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "thumbnail_alt": "Invoice Maker screenshot",
+   "thumbnail_path": "assets/img/invoice/mainimg.JPG",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  },
+  {
+   "slug": "bahrain-unique",
+   "label": "E-commerce",
+   "title": "Bahrain Unique",
+   "summary": "An online shop for customers in Bahrain, with product categories, a wishlist, a cart and home delivery.",
+   "category": "commerce",
+   "label_bn": "ই-কমার্স",
+   "live_url": "https://bahrainunique.com/",
+   "repo_url": null,
+   "title_bn": null,
+   "created_on": "2026-12-29",
+   "sort_order": 100,
+   "summary_bn": "বাহরাইনের গ্রাহকদের জন্য অনলাইন শপ, যেখানে আছে পণ্যের ক্যাটাগরি, উইশলিস্ট, কার্ট ও হোম ডেলিভারি।",
+   "has_details": false,
+   "is_featured": false,
+   "technologies": [
+    "JavaScript",
+    "NodeJS",
+    "VueJS",
+    "Angular",
+    "MongoDB",
+    "MySQL"
+   ],
+   "thumbnail_alt": "Bahrain Unique shop screenshot",
+   "thumbnail_path": "assets/img/bah1.webp",
+   "technologies_bn": null,
+   "thumbnail_alt_bn": null
+  }
+ ],
+ "settings": {
+  "show_blog": true,
+  "site_title": "Amran Muhammad | Senior QA Automation Engineer",
+  "show_qa_lab": true,
+  "contact_intro": "Send me a message here, or reach me directly by email or phone.",
+  "site_title_bn": "আমরান মুহাম্মদ | সিনিয়র কিউএ অটোমেশন ইঞ্জিনিয়ার",
+  "projects_intro": "SaaS platforms, business tools and web experiences I have built or contributed to. Every project is live, so you can try it yourself.",
+  "show_strengths": true,
+  "contact_eyebrow": "Let’s build reliable products",
+  "contact_heading": "Need a QA partner or product engineer?_",
+  "contact_intro_bn": "এখানে বার্তা পাঠান, অথবা সরাসরি ইমেইল বা ফোনে যোগাযোগ করুন।",
+  "meta_description": "Amran Muhammad is a Senior QA Automation Engineer in Sylhet, Bangladesh. Playwright E2E, API and cross-browser testing, backed by full-stack development experience.",
+  "projects_eyebrow": "Selected work · 10 live projects",
+  "projects_heading": "Projects I have built_",
+  "share_image_path": "assets/img/social-preview.jpg",
+  "projects_intro_bn": "আমার তৈরি বা অবদান রাখা SaaS প্ল্যাটফর্ম, ব্যবসায়িক টুল ও ওয়েব প্রজেক্ট। প্রতিটি প্রজেক্ট লাইভ, তাই নিজেই ব্যবহার করে দেখতে পারেন।",
+  "show_testimonials": true,
+  "contact_eyebrow_bn": "চলুন নির্ভরযোগ্য প্রোডাক্ট তৈরি করি",
+  "contact_heading_bn": "কিউএ পার্টনার বা প্রোডাক্ট ইঞ্জিনিয়ার প্রয়োজন?_",
+  "meta_description_bn": null,
+  "projects_eyebrow_bn": "নির্বাচিত কাজ · ১০টি লাইভ প্রজেক্ট",
+  "projects_heading_bn": "আমার তৈরি প্রজেক্ট_",
+  "show_certifications": true
+ },
+ "education": [
+  {
+   "degree": "Bachelor of Science in Computer Science & Engineering",
+   "end_date": "2018-12-01",
+   "degree_bn": "কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিংয়ে স্নাতক",
+   "start_date": "2015-01-01",
+   "description": null,
+   "institution": "Leading University, Sylhet",
+   "description_bn": null,
+   "institution_bn": null
+  },
+  {
+   "degree": "HSC",
+   "end_date": "2014-06-01",
+   "degree_bn": null,
+   "start_date": "2012-07-01",
+   "description": null,
+   "institution": "Sylhet Government College, Sylhet",
+   "description_bn": null,
+   "institution_bn": null
+  },
+  {
+   "degree": "SSC",
+   "end_date": "2011-01-01",
+   "degree_bn": null,
+   "start_date": "2007-01-01",
+   "description": null,
+   "institution": "Balaganj D N High School, Balaganj - Sylhet",
+   "description_bn": null,
+   "institution_bn": null
+  }
+ ],
+ "strengths": [
+  {
+   "title": "Quality-first engineering",
+   "title_bn": "কোয়ালিটি-ফার্স্ট ইঞ্জিনিয়ারিং",
+   "description": "Designing resilient QA systems that catch issues before they reach production and reduce release risk.",
+   "description_bn": "এমন নির্ভরযোগ্য কিউএ ব্যবস্থা তৈরি করি যা প্রোডাকশনের আগেই সমস্যা শনাক্ত করে এবং রিলিজ ঝুঁকি কমায়।"
+  },
+  {
+   "title": "Automation architecture",
+   "title_bn": "অটোমেশন আর্কিটেকচার",
+   "description": "Building scalable Playwright-based test ecosystems for E2E, API, and cross-browser validation.",
+   "description_bn": "E2E, API এবং ক্রস-ব্রাউজার যাচাইয়ের জন্য স্কেলযোগ্য Playwright-ভিত্তিক টেস্ট ব্যবস্থা তৈরি করি।"
+  },
+  {
+   "title": "Full-stack awareness",
+   "title_bn": "ফুল-স্ট্যাক ধারণা",
+   "description": "Bridging frontend, backend, and deployment realities to create smarter, more testable web applications.",
+   "description_bn": "আরও কার্যকর ও পরীক্ষাযোগ্য ওয়েব অ্যাপ তৈরিতে ফ্রন্টএন্ড, ব্যাকএন্ড ও ডেপ্লয়মেন্টের বাস্তবতা একত্র করি।"
+  },
+  {
+   "title": "Team enablement",
+   "title_bn": "দলের সক্ষমতা বৃদ্ধি",
+   "description": "Mentoring junior engineers and fostering a quality mindset across product, QA, and engineering teams.",
+   "description_bn": "জুনিয়র ইঞ্জিনিয়ারদের মেন্টর করি এবং প্রোডাক্ট, কিউএ ও ইঞ্জিনিয়ারিং দলে মানসম্মত কাজের সংস্কৃতি গড়ে তুলি।"
+  }
+ ],
+ "blog_posts": [],
+ "experiences": [
+  {
+   "company": "AppifyLab",
+   "end_date": null,
+   "job_title": "Senior Software QA Engineer",
+   "company_bn": null,
+   "start_date": "2025-11-01",
+   "description": "I serve as a Senior Software QA Engineer at Appifylab, where I am instrumental in guaranteeing the quality, performance, and reliability of our flagship no-code LMS platform, EzyCourse, and other key SaaS products.\n\nMy primary focus is on designing, implementing, and maintaining robust automated testing solutions using Playwright. I leverage this modern framework to conduct extensive end-to-end, cross-browser, and API testing, integrating these reliable checks directly into our CI/CD pipelines to ensure swift and confident deployments.\n\nI am responsible for defining overarching QA strategies, creating detailed test plans, and leading both complex manual and automated testing efforts. Furthermore, I mentor and coach junior QA engineers on automation best practices and collaborate closely with product and development teams to cultivate a comprehensive Quality-First mindset across the organization. Ultimately, my goal is to ensure a flawless and seamless user experience for our global clientele.",
+   "job_title_bn": "সিনিয়র সফটওয়্যার কিউএ ইঞ্জিনিয়ার",
+   "description_bn": "AppifyLab-এ সিনিয়র সফটওয়্যার কিউএ ইঞ্জিনিয়ার হিসেবে আমি আমাদের প্রধান নো-কোড LMS প্ল্যাটফর্ম EzyCourse এবং অন্যান্য SaaS পণ্যের মান, কার্যক্ষমতা ও নির্ভরযোগ্যতা নিশ্চিত করি।\n\nPlaywright ব্যবহার করে শক্তিশালী স্বয়ংক্রিয় টেস্টিং সমাধান ডিজাইন, বাস্তবায়ন ও রক্ষণাবেক্ষণ আমার প্রধান কাজ। দ্রুত ও আত্মবিশ্বাসী ডেপ্লয়মেন্ট নিশ্চিত করতে E2E, ক্রস-ব্রাউজার ও API পরীক্ষা সরাসরি CI/CD পাইপলাইনে যুক্ত করি।\n\nআমি সামগ্রিক কিউএ কৌশল নির্ধারণ, বিস্তারিত টেস্ট পরিকল্পনা তৈরি এবং জটিল ম্যানুয়াল ও স্বয়ংক্রিয় পরীক্ষার নেতৃত্ব দিই। পাশাপাশি জুনিয়র কিউএ ইঞ্জিনিয়ারদের অটোমেশনের সেরা চর্চায় প্রশিক্ষণ দিই এবং প্রতিষ্ঠানে কোয়ালিটি-ফার্স্ট মানসিকতা গড়ে তুলতে প্রোডাক্ট ও ডেভেলপমেন্ট দলের সঙ্গে কাজ করি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "YO Tech Limited",
+   "end_date": "2025-11-01",
+   "job_title": "Senior Software Developer",
+   "company_bn": null,
+   "start_date": "2023-08-01",
+   "description": "I've delivered tailored tech solutions aligning with client goals, including REST APIs and Web apps. My role spanned analysis, design, development, and deployment, with a focus on leading the flagship website creation. Committed to building a strong, innovative core, I seamlessly integrate advancements while upholding industry best practices.",
+   "job_title_bn": "সিনিয়র সফটওয়্যার ডেভেলপার",
+   "description_bn": "ক্লায়েন্টের লক্ষ্য অনুযায়ী REST API ও ওয়েব অ্যাপসহ কাস্টম প্রযুক্তি সমাধান দিয়েছি। বিশ্লেষণ, ডিজাইন, ডেভেলপমেন্ট ও ডেপ্লয়মেন্টের পাশাপাশি প্রধান ওয়েবসাইট তৈরিতে নেতৃত্ব দিয়েছি এবং ইন্ডাস্ট্রির সেরা চর্চা বজায় রেখেছি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "AppifyLab",
+   "end_date": "2023-07-01",
+   "job_title": "Senior Software Engineer",
+   "company_bn": null,
+   "start_date": "2023-05-01",
+   "description": "I focused on Adonis, Laravel, Vue, React, and DevOps, crafting, sustaining, and managing applications. I offered tech guidance and mentorship to juniors, impacting architecture, design choices, and deployment procedures.",
+   "job_title_bn": "সিনিয়র সফটওয়্যার ইঞ্জিনিয়ার",
+   "description_bn": "Adonis, Laravel, Vue, React ও DevOps ব্যবহার করে অ্যাপ্লিকেশন তৈরি, রক্ষণাবেক্ষণ ও পরিচালনা করেছি। জুনিয়রদের কারিগরি দিকনির্দেশনা ও মেন্টরিং দিয়েছি এবং আর্কিটেকচার, ডিজাইন ও ডেপ্লয়মেন্ট সিদ্ধান্তে অবদান রেখেছি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "Lehoa",
+   "end_date": "2023-10-01",
+   "job_title": "Mentor, IT Team",
+   "company_bn": null,
+   "start_date": "2022-05-01",
+   "description": "I led and evaluated software from Lehoa IT, supervising Vue, Nuxt, and Express.js web app development. Upholding top-tier quality, performance, and user experience remained my priority throughout.",
+   "job_title_bn": "মেন্টর, আইটি টিম",
+   "description_bn": "Lehoa IT-এর সফটওয়্যার কার্যক্রমে নেতৃত্ব ও মূল্যায়ন করেছি এবং Vue, Nuxt ও Express.js ওয়েব অ্যাপ ডেভেলপমেন্ট তত্ত্বাবধান করেছি। মান, কার্যক্ষমতা ও ব্যবহারকারীর অভিজ্ঞতা ছিল সর্বোচ্চ অগ্রাধিকার।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "Human Capital Group WLL, Doha - Qatar",
+   "end_date": "2023-02-01",
+   "job_title": "System Developer",
+   "company_bn": null,
+   "start_date": "2021-08-01",
+   "description": "I developed websites with Laravel, Vue, and utilized ERPNEXT for HRMS. Proficient in Python, JavaScript, jQuery, HTML, CSS, and SCSS, I created SaaS-based apps and coded customer front-end applications. Additionally, I oversaw hosting, server setups for domains, and configured cloud platforms, including AWS services like LightSail, EC2, S3, SES, and Route 53.",
+   "job_title_bn": "সিস্টেম ডেভেলপার",
+   "description_bn": "Laravel ও Vue দিয়ে ওয়েবসাইট তৈরি এবং HRMS-এর জন্য ERPNEXT ব্যবহার করেছি। Python, JavaScript, jQuery, HTML, CSS ও SCSS দিয়ে SaaS অ্যাপ ও গ্রাহকমুখী ফ্রন্টএন্ড তৈরি করেছি। হোস্টিং, ডোমেইন সার্ভার এবং LightSail, EC2, S3, SES ও Route 53-সহ AWS সেবা কনফিগার করেছি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "YO Tech Limited",
+   "end_date": "2021-07-01",
+   "job_title": "Software Developer",
+   "company_bn": null,
+   "start_date": "2020-09-01",
+   "description": "I built strong web apps with Angular, Node.js, and Express.js, integrating secure payment methods for smooth transactions and ensuring efficient, user-friendly solutions.",
+   "job_title_bn": "সফটওয়্যার ডেভেলপার",
+   "description_bn": "Angular, Node.js ও Express.js দিয়ে শক্তিশালী ওয়েব অ্যাপ তৈরি করেছি এবং নির্বিঘ্ন লেনদেনের জন্য নিরাপদ পেমেন্ট ব্যবস্থা যুক্ত করেছি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  },
+  {
+   "company": "AppifyLab",
+   "end_date": "2020-09-01",
+   "job_title": "Software Engineer",
+   "company_bn": null,
+   "start_date": "2019-09-01",
+   "description": "I engaged in both front-end and back-end development, demonstrating proficiency across programming languages, frameworks, and databases. I ensured the smooth integration of components, resulting in dynamic web solutions.",
+   "job_title_bn": "সফটওয়্যার ইঞ্জিনিয়ার",
+   "description_bn": "ফ্রন্টএন্ড ও ব্যাকএন্ড উভয় ডেভেলপমেন্টে কাজ করেছি এবং বিভিন্ন প্রোগ্রামিং ভাষা, ফ্রেমওয়ার্ক ও ডেটাবেজ ব্যবহার করেছি। কম্পোনেন্টগুলোর নির্বিঘ্ন সমন্বয়ের মাধ্যমে গতিশীল ওয়েব সমাধান তৈরি করেছি।",
+   "responsibilities": [],
+   "responsibilities_bn": null
+  }
+ ],
+ "social_links": [
+  {
+   "url": "https://github.com/amran-muhammad",
+   "platform": "github"
+  },
+  {
+   "url": "https://www.linkedin.com/in/md-amran-1ba14a143/",
+   "platform": "linkedin"
+  },
+  {
+   "url": "https://www.facebook.com/mohammed.amran.58/",
+   "platform": "facebook"
+  },
+  {
+   "url": "https://www.instagram.com/amran._.muhammad/",
+   "platform": "instagram"
+  }
+ ],
+ "testimonials": [],
+ "certifications": [],
+ "skill_categories": [
+  {
+   "name": "QA & testing",
+   "skills": [
+    {
+     "name": "Playwright",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "E2E testing",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "API testing",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Cross-browser testing",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Performance testing",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Test planning",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "CI/CD pipelines",
+     "level": null,
+     "name_bn": null
+    }
+   ],
+   "name_bn": "কিউএ ও টেস্টিং"
+  },
+  {
+   "name": "Backend",
+   "skills": [
+    {
+     "name": "Node.js",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "AdonisJS",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "Express.js",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "PHP",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "Laravel",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "Python",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "ERPNext",
+     "level": "working",
+     "name_bn": null
+    }
+   ],
+   "name_bn": "ব্যাকএন্ড"
+  },
+  {
+   "name": "Frontend",
+   "skills": [
+    {
+     "name": "JavaScript",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "HTML5",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "CSS3",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "React",
+     "level": "basic",
+     "name_bn": null
+    },
+    {
+     "name": "Vue.js",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "Nuxt.js",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "Angular",
+     "level": "working",
+     "name_bn": null
+    },
+    {
+     "name": "Ionic",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Flutter",
+     "level": "basic",
+     "name_bn": null
+    }
+   ],
+   "name_bn": "ফ্রন্টএন্ড"
+  },
+  {
+   "name": "Databases",
+   "skills": [
+    {
+     "name": "PostgreSQL",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "MySQL",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "MongoDB",
+     "level": "advanced",
+     "name_bn": null
+    },
+    {
+     "name": "pgvector",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Pinecone",
+     "level": null,
+     "name_bn": null
+    }
+   ],
+   "name_bn": "ডেটাবেস"
+  },
+  {
+   "name": "AI integration",
+   "skills": [
+    {
+     "name": "OpenAI API",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Claude API",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "RAG pipelines",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Vector search",
+     "level": null,
+     "name_bn": null
+    }
+   ],
+   "name_bn": "এআই ইন্টিগ্রেশন"
+  },
+  {
+   "name": "DevOps & cloud",
+   "skills": [
+    {
+     "name": "Docker",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "AWS",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Azure",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "GCP",
+     "level": null,
+     "name_bn": null
+    },
+    {
+     "name": "Git",
+     "level": null,
+     "name_bn": null
+    }
+   ],
+   "name_bn": "ডেভঅপস ও ক্লাউড"
+  }
+ ],
+ "project_categories": [
+  {
+   "name": "SaaS",
+   "slug": "saas",
+   "name_bn": null
+  },
+  {
+   "name": "Tools",
+   "slug": "tools",
+   "name_bn": "টুলস"
+  },
+  {
+   "name": "Experiences",
+   "slug": "experiences",
+   "name_bn": "এক্সপেরিয়েন্স"
+  },
+  {
+   "name": "Commerce",
+   "slug": "commerce",
+   "name_bn": "কমার্স"
+  }
+ ]
+}

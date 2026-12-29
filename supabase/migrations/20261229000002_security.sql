@@ -1,4 +1,4 @@
--- 2 of 3: who may read and write each table.
+-- 2 of 4: who may read and write each table.
 -- Visitors use the "anon" role. Signed-in users are "authenticated", but only
 -- people listed in admin_users can see drafts or change anything.
 

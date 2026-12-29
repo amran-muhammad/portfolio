@@ -1,4 +1,4 @@
-// Resets the local Supabase database, then runs the database and admin tests against it.
+// Resets the local Supabase database, then runs the database, public site and admin tests against it.
 const { execFileSync, spawnSync } = require('node:child_process');
 const path = require('node:path');
 
@@ -10,7 +10,7 @@ const env = Object.fromEntries(cli('status', '-o', 'env').split(/\r?\n/)
   .map((line) => line.match(/^([A-Z_0-9]+)="?(.*?)"?$/)).filter(Boolean).map(([, key, value]) => [key, value]));
 const node = (...args) => spawnSync(process.execPath, args, { cwd: root, stdio: 'inherit', env: { ...process.env, ...env } }).status;
 
-// The admin tests add and change content, so the starting content is checked first.
+// The other tests add and change content, so the starting content is checked first.
 const database = node('--test', '--test-reporter=spec', 'supabase/tests/database.test.js');
-const admin = node('node_modules/@playwright/test/cli.js', 'test', '--config=playwright.admin.config.js');
-process.exit(database || admin);
+const pages = node('node_modules/@playwright/test/cli.js', 'test', '--config=playwright.admin.config.js');
+process.exit(database || pages);

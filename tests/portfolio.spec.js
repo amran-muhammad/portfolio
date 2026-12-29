@@ -1,6 +1,9 @@
 const { test, expect } = require('@playwright/test');
 const { AxeBuilder } = require('@axe-core/playwright');
 const { blockOtherSites, sidewaysOverflow } = require('./helpers');
+const content = require('../data/content.json');
+
+const { projects } = content;
 
 test.beforeEach(({ page, baseURL }) => blockOtherSites(page, baseURL));
 
@@ -55,7 +58,9 @@ test('every in-page link has a target', async ({ page }) => {
   expect(missing).toEqual([]);
 });
 
-for (const [category, count] of [['All', 10], ['SaaS', 3], ['Tools', 3], ['Experiences', 3], ['Commerce', 1]]) {
+// The daily job updates this saved copy, so the tests follow the content.
+const categories = [['All', projects.length], ...content.project_categories.map(({ name, slug }) => [name, projects.filter((project) => project.category === slug).length])];
+for (const [category, count] of categories) {
   test(`filters projects by ${category}`, async ({ page }) => {
     await page.goto('/');
     await page.getByRole('button', { name: category, exact: true }).click();
@@ -66,8 +71,9 @@ for (const [category, count] of [['All', 10], ['SaaS', 3], ['Tools', 3], ['Exper
 
 test('searches projects and explains an empty result', async ({ page }) => {
   await page.goto('/');
-  await page.locator('#projectSearch').fill('laravel');
-  await expect(page.locator('.project-card:visible')).toHaveCount(1);
+  await page.locator('#projectSearch').fill(projects[0].title.toLowerCase());
+  await expect(page.locator('.project-card:visible').first()).toContainText(projects[0].title);
+  expect(await page.locator('.project-card:visible').count()).toBeLessThan(projects.length);
   await expect(page.locator('#projectEmpty')).toBeHidden();
   await page.locator('#projectSearch').fill('no such project');
   await expect(page.locator('.project-card:visible')).toHaveCount(0);

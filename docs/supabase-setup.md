@@ -14,7 +14,10 @@ Open **SQL Editor**. For each file below, in this order, paste the whole file in
 1. [`supabase/migrations/20261229000001_schema.sql`](../supabase/migrations/20261229000001_schema.sql): tables
 2. [`supabase/migrations/20261229000002_security.sql`](../supabase/migrations/20261229000002_security.sql): who can read and change what
 3. [`supabase/migrations/20261229000003_storage.sql`](../supabase/migrations/20261229000003_storage.sql): image and document storage
-4. [`supabase/seed.sql`](../supabase/seed.sql): your current website content
+4. [`supabase/migrations/20261229000004_site_content.sql`](../supabase/migrations/20261229000004_site_content.sql): what the home page reads
+5. [`supabase/seed.sql`](../supabase/seed.sql): your current website content
+
+If you already ran the first three files and the content file, run only the fourth one now.
 
 Each file should finish without an error. If one fails, stop there and fix it before you run the next.
 
@@ -55,13 +58,53 @@ Both are safe in website code, because the database rules decide what they can d
 
 Run `npm start`, open http://127.0.0.1:4173/admin/login.html and log in with the user from step 3. If you forget the password, set a new one in the Supabase dashboard.
 
+## 6. Publish the website
+
+The website is served by GitHub Pages from the `master` branch.
+
+1. Check the site on your own computer first: `npm start`, then open http://127.0.0.1:4173. Change something small in the admin and reload the page. The change should appear.
+2. Commit `assets/js/supabase-config.js` and merge your branch into `master`. GitHub Pages publishes it within a few minutes.
+3. On GitHub, open **Settings > Actions > General > Workflow permissions** and allow **Read and write permissions**.
+4. Open **Actions > Save content > Run workflow** once. After that it runs every day.
+5. Go through the checklist below on the live site.
+
+### What happens when you edit content
+
+- **Visitors** see a change as soon as they load the page. You don't need to publish the site again.
+- **Search engines and link previews** read a copy saved in the page. The **Save content** job refreshes it every day, and you can run it by hand at any time. To do it on your own computer, run `npm run save-content` and commit the changed files.
+- **If Supabase is down**, visitors see the saved copy of the home page, and the contact form sends an email instead. The project and blog pages show a message with a **Try again** button.
+
+GitHub turns off scheduled jobs after 60 days without activity in a repository. If that happens, open the job in **Actions** and turn it on again. The daily visit should also keep a free Supabase project from being paused for inactivity.
+
+## 7. Testing checklist
+
+Automatic tests cover most of this on a local copy. These are the checks to do by hand on the live site.
+
+**Content**
+- [ ] The home page shows your name, projects, experience, education and skills.
+- [ ] A project saved as a draft does not appear. After you publish it, it does.
+- [ ] A project with a description or gallery has a **Details** link, and its page opens.
+- [ ] Search, categories and sorting work together.
+- [ ] The first published certificate, testimonial or blog post makes its section appear.
+- [ ] Bangla and English, and the dark and light themes, look right on a phone and a computer.
+
+**Contact form**
+- [ ] A test message appears in the admin under **Messages**.
+- [ ] The email alert arrives in your inbox.
+
+**Security**
+- [ ] `/admin/` sends you to the login page when you are logged out.
+- [ ] Creating a new account is turned off in Supabase.
+- [ ] In a private window, `https://YOUR-PROJECT.supabase.co/rest/v1/contact_messages?apikey=YOUR_PUBLISHABLE_KEY` shows no messages.
+- [ ] The repository has no secret key, `service_role` key or password.
+
 ## Good to know
 
 - New items start as drafts. Visitors only see published ones.
 - Uploaded files are public to anyone who has the address, even when the item using them is a draft.
 - The contact form accepts up to 3 messages an hour from one email address, and 30 an hour in total.
 
-## Test the database and admin on your own computer
+## Test everything on your own computer
 
 With Docker running:
 

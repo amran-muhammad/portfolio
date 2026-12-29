@@ -1,4 +1,4 @@
--- 3 of 3: file storage.
+-- 3 of 4: file storage.
 -- Both buckets are public: anyone with a file's address can open it, even if
 -- the project or post using it is still a draft. Do not upload private files.
 -- SVG is left out because it can contain scripts.

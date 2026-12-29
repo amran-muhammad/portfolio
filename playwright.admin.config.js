@@ -1,11 +1,13 @@
-// Admin tests need a local Supabase. Run them with: npm run test:database
+// These tests need a local Supabase. Run them with: npm run test:database
 const base = require('./playwright.config');
 
 module.exports = {
   ...base,
   testDir: './supabase/tests',
-  testMatch: '*.spec.js',
   retries: 0,
   reporter: 'list',
-  projects: [{ name: 'admin', use: { ...base.projects[0].use } }],
+  // One after the other, because the admin tests change content that the site tests look at.
+  projects: ['site', 'admin'].map((name, index, all) => ({
+    name, testMatch: `${name}.spec.js`, dependencies: all.slice(0, index), use: { ...base.projects[0].use },
+  })),
 };

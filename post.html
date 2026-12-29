@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog post | Amran Muhammad</title>
+  <meta name="description" content="An article by Amran Muhammad.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog post | Amran Muhammad">
+  <meta property="og:description" content="An article by Amran Muhammad.">
+  <meta property="og:image" content="https://amran-muhammad.github.io/portfolio/assets/img/social-preview.jpg">
+  <script>
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('site-theme') || 'dark');
+    } catch (error) { /* Storage is blocked, so the dark theme stays. */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/color.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <link rel="stylesheet" href="assets/css/lab.css">
+</head>
+<body>
+  <nav class="lab-nav" aria-label="Main">
+    <div class="container">
+      <a href="index.html">← Portfolio</a>
+      <span class="lab-nav__pages lab-nav__pages--short"><a href="blog.html">Blog</a></span>
+      <button class="preference-button language-toggle" type="button"><span class="language-toggle__label">বাংলা</span></button>
+      <button class="preference-button theme-toggle" type="button"><i aria-hidden="true"></i></button>
+    </div>
+  </nav>
+
+  <main class="container lab" id="page" data-own-language></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Amran Muhammad</p>
+      <a href="index.html#contact">Contact me</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/jquery-2.2.4.min.js"></script>
+  <script src="assets/js/preferences.js"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/post.js"></script>
+</body>
+</html>

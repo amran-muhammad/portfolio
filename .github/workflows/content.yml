@@ -1,0 +1,38 @@
+name: Save content
+
+# Visitors always see the latest content from Supabase. This keeps the saved copy in the
+# page fresh for search engines, and the daily visit keeps a free Supabase project active.
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: save-content
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run save-content
+      - name: Publish the saved copy if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html data/content.json sitemap.xml
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Save content from Supabase"
+          git push
+          # Pushes made by a workflow do not start a GitHub Pages build, so ask for one.
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

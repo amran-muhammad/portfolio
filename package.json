@@ -8,7 +8,8 @@
     "quality-report": "node scripts/quality-report.js quality-results data/quality.json",
     "db:start": "supabase start -x realtime,imgproxy,mailpit,postgres-meta,studio,edge-runtime,logflare,vector,supavisor",
     "db:stop": "supabase stop",
-    "test:database": "node scripts/test-database.js"
+    "test:database": "node scripts/test-database.js",
+    "save-content": "node scripts/save-content.js"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.0",

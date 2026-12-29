@@ -1,5 +1,5 @@
 -- Starting content: what the static site showed before it moved to Supabase.
--- Run once, after the three migration files. It stops if content already exists.
+-- Run once, after the four migration files. It stops if content already exists.
 
 begin;
 
