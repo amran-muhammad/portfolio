@@ -40,7 +40,20 @@ In the project's API settings, copy these two values:
 - **Project URL**, such as `https://abcd.supabase.co`
 - **Publishable key**, which starts with `sb_publishable_`
 
+Put them in [`assets/js/supabase-config.js`](../assets/js/supabase-config.js):
+
+```js
+window.SUPABASE_CONFIG = {
+  url: 'https://abcd.supabase.co',
+  publishableKey: 'sb_publishable_...',
+};
+```
+
 Both are safe in website code, because the database rules decide what they can do. Never put a **secret** key, a **service_role** key or the database password in this repository.
+
+## 5. Open the admin
+
+Run `npm start`, open http://127.0.0.1:4173/admin/login.html and log in with the user from step 3. If you forget the password, set a new one in the Supabase dashboard.
 
 ## Good to know
 
@@ -48,7 +61,7 @@ Both are safe in website code, because the database rules decide what they can d
 - Uploaded files are public to anyone who has the address, even when the item using them is a draft.
 - The contact form accepts up to 3 messages an hour from one email address, and 30 an hour in total.
 
-## Test the database on your own computer
+## Test the database and admin on your own computer
 
 With Docker running:
 

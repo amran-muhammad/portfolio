@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; connect-src 'self' https://*.supabase.co http://127.0.0.1:54321; img-src 'self' https: http://127.0.0.1:54321 data: blob:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Dashboard | Portfolio admin</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script src="../assets/js/admin/theme.js"></script>
+  <script src="../assets/js/supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous" defer></script>
+  <script type="module" src="../assets/js/admin/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="layout" id="layout" hidden>
+    <header class="topbar">
+      <button class="button topbar__menu" id="menuButton" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      <strong>Portfolio admin</strong>
+      <span class="topbar__space"></span>
+      <a class="button" href="../index.html" target="_blank" rel="noopener">View website</a>
+      <button class="button" id="themeButton" type="button"></button>
+      <button class="button" id="logoutButton" type="button">Log out</button>
+    </header>
+    <nav class="sidebar" id="sidebar" aria-label="Admin sections"></nav>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+  <p class="boot" id="boot" role="status">Loading...</p>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
