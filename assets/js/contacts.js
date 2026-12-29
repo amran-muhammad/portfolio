@@ -34,7 +34,7 @@
     function save(values) {
         if (!Site.connected) return Promise.resolve(false);
         return Site.request('rpc/send_contact_message', {
-            body: { name: values.from_name, email: values.email, subject: values.subject, message: values.message, website: form.elements.website.value }
+            body: { name: values.from_name, email: values.email, subject: values.subject, message: values.message, website: form.elements.hp_check.value }
         }).then(function() {
             return true;
         }, function(error) {
@@ -46,7 +46,7 @@
 
     // The email library comes from a CDN, so it may be blocked or offline.
     function sendEmail(values) {
-        if (form.elements.website.value) return Promise.resolve();
+        if (form.elements.hp_check.value) return Promise.resolve();
         if (!window.emailjs) return Promise.reject(new Error('email'));
         return window.emailjs.send(SERVICE_ID, TEMPLATE_ID, values, { publicKey: PUBLIC_KEY });
     }

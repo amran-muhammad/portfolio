@@ -186,7 +186,7 @@ test('contact form saves the message, then sends the email alert', async ({ page
   expect(await page.evaluate(() => window.sentEmail[2].subject)).toBe('First');
 
   // Bots that fill in the hidden field get the same answer, but nothing is saved or sent.
-  await page.locator('#contactWebsite').evaluate((input) => { input.value = 'spam'; });
+  await page.locator('#contactTrap').evaluate((input) => { input.value = 'spam'; });
   await send('Spam');
   await expect(page.locator('#contactStatus')).toHaveAttribute('data-state', 'sent');
   await expect(page.getByLabel('Subject')).toHaveValue('');
