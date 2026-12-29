@@ -2,5 +2,5 @@
 // Never put a secret key or a service_role key in this file.
 window.SUPABASE_CONFIG = {
   url: 'https://tkqzpnipkgzzlzrkahwl.supabase.co',
-  publishableKey: '',
+  publishableKey: 'sb_publishable_vgkUVd-ce2SoS8mwdb0kQA_p1iovuUh',
 };
