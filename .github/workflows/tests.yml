@@ -39,6 +39,19 @@ jobs:
           name: quality-results
           path: quality-results/
 
+  database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run db:start > /dev/null
+      - run: npm run test:database
+
   # Publishes failing runs too, so the dashboard stays honest.
   publish-results:
     needs: test
