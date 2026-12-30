@@ -1,17 +1,10 @@
-/* Quality dashboard and Break this page */
-.lab-nav {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  border-bottom: 1px solid var(--line);
-  background: var(--menu-active-background);
-}
+/* Quality dashboard, Break this page, project and blog pages. Loaded after site.css. */
 
 .lab-nav .container {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 24px;
+  gap: 10px 20px;
   padding-top: 14px;
   padding-bottom: 14px;
 }
@@ -19,25 +12,7 @@
 .lab-nav__pages {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 24px;
-  margin-left: auto;
-}
-
-.lab-nav a {
-  font-family: var(--sans);
-  font-size: 0.92rem;
-  font-weight: 500;
-  text-transform: none;
-  color: var(--muted);
-}
-
-.lab-nav a:hover,
-.lab-nav a[aria-current] {
-  color: var(--heading);
-}
-
-.lab-nav a[aria-current] {
-  box-shadow: 0 2px 0 var(--accent);
+  gap: 8px 28px;
 }
 
 .lab {
@@ -46,24 +21,22 @@
 }
 
 .lab__title {
-  margin-top: 0;
-  color: var(--heading);
-  font-family: var(--serif);
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
-  font-weight: 500;
+  margin-bottom: 28px;
+  font-size: clamp(2.3rem, 6vw, 4.8rem);
+  overflow-wrap: anywhere;
 }
 
 .lab__intro {
-  max-width: 70ch;
-  color: var(--muted);
-  font-size: 1.08rem;
+  max-width: 64ch;
+  font: 400 1.1rem/1.6 var(--mono);
 }
 
 .lab__note {
-  padding: 12px 16px;
-  border-left: 2px solid var(--accent);
-  background: var(--card-surface);
-  color: var(--heading);
+  padding: 14px 18px;
+  border: var(--border);
+  background: var(--yellow);
+  color: #000;
+  font-weight: 700;
 }
 
 .lab__hint {
@@ -73,31 +46,18 @@
 
 .lab__link,
 .lab__link:hover {
-  color: var(--heading);
+  color: var(--text);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .lab h2 {
-  margin-bottom: 14px;
-  color: var(--heading);
-  font-family: var(--sans);
-  font-size: 1.35rem;
-  font-weight: 600;
+  margin-bottom: 18px;
+  font-size: 1.6rem;
 }
 
 #report section {
   margin-top: 48px;
-}
-
-.lab a:focus-visible,
-.lab-nav a:focus-visible,
-.lab button:focus-visible,
-.lab input:focus-visible,
-.lab summary:focus-visible,
-.lab [tabindex="0"]:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
 }
 
 .tiles {
@@ -109,22 +69,19 @@
 .tile,
 .panel {
   padding: 20px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  background: var(--card-surface);
+  border: var(--border);
+  background: var(--paper);
 }
 
 .tile dt {
   color: var(--muted);
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .tile dd {
   margin: 4px 0 0;
-  color: var(--heading);
-  font-size: 1.5rem;
-  font-weight: 600;
+  font: 900 1.7rem/1.2 var(--display);
   white-space: nowrap;
 }
 
@@ -134,7 +91,7 @@
 
 .status {
   --status: #72b987;
-  color: var(--heading);
+  color: var(--text);
   font-size: 0.85rem;
   font-weight: 600;
   white-space: nowrap;
@@ -143,10 +100,10 @@
 .status::before {
   content: "";
   display: inline-block;
-  width: 8px;
-  height: 8px;
+  width: 12px;
+  height: 12px;
   margin-right: 8px;
-  border-radius: 50%;
+  border: 2px solid var(--line);
   background: var(--status);
 }
 
@@ -164,7 +121,7 @@
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 8px;
-  color: var(--heading);
+  color: var(--text);
 }
 
 .score__value {
@@ -173,22 +130,20 @@
 
 .score__track {
   grid-column: 1 / -1;
-  height: 8px;
-  overflow: hidden;
-  border-radius: 4px;
-  background: var(--line);
+  height: 20px;
+  border: 3px solid var(--line);
+  background: var(--soft);
 }
 
 .score__fill {
   display: block;
   height: 100%;
-  border-radius: 4px;
-  background: var(--accent);
+  background: var(--orange);
 }
 
 .table-scroll {
   overflow: auto;
-  border: 1px solid var(--line);
+  border: var(--border);
 }
 
 .table-scroll--tall {
@@ -206,15 +161,15 @@
 .lab th,
 .lab td {
   padding: 10px 14px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 2px solid var(--line);
   text-align: left;
 }
 
 .lab th {
   position: sticky;
   top: 0;
-  background: var(--panel-strong);
-  color: var(--heading);
+  background: var(--soft);
+  color: var(--text);
   font-weight: 600;
   white-space: nowrap;
 }
@@ -245,24 +200,23 @@
   gap: 12px;
   align-items: center;
   padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-  color: var(--heading);
+  border-bottom: 2px solid var(--line);
+  color: var(--text);
 }
 
 .lab input {
   width: 100%;
   padding: 9px 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: 2px;
-  background: var(--bg);
-  color: var(--heading);
+  border: 3px solid var(--line);
+  background: var(--paper);
+  color: var(--text);
   font: inherit;
 }
 
 .cart__remove {
   border: 0;
   background: transparent;
-  color: var(--heading);
+  color: var(--text);
   font-size: 0.85rem;
   text-decoration: underline;
   cursor: pointer;
@@ -278,7 +232,7 @@
 .inline-form label {
   grid-column: 1 / -1;
   margin: 0;
-  color: var(--heading);
+  color: var(--text);
   font-size: 0.85rem;
   font-weight: 600;
 }
@@ -291,7 +245,7 @@
 .shop-message {
   min-height: 1.7em;
   margin: 6px 0 0;
-  color: var(--heading);
+  color: var(--text);
   font-size: 0.9rem;
 }
 
@@ -304,36 +258,35 @@
 
 .totals dt {
   color: var(--muted);
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .totals dd {
   margin: 0;
-  color: var(--heading);
+  color: var(--text);
   text-align: right;
 }
 
 .totals .totals__main {
   padding-top: 8px;
-  border-top: 1px solid var(--line-strong);
-  color: var(--heading);
+  border-top: 3px solid var(--line);
+  color: var(--text);
   font-weight: 700;
 }
 
 .orders {
   margin-bottom: 14px;
-  color: var(--heading);
+  color: var(--text);
 }
 
 .bug {
   padding: 14px 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 2px solid var(--line);
 }
 
 .bug h3 {
   margin: 0 0 4px;
-  color: var(--heading);
-  font-family: var(--sans);
+  color: var(--text);
   font-size: 1rem;
   font-weight: 600;
 }
@@ -354,9 +307,9 @@
   margin: 12px 0 0;
   padding: 14px;
   overflow-x: auto;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  color: var(--heading);
+  border: 3px solid var(--line);
+  background: var(--paper);
+  color: var(--text);
   font-size: 0.78rem;
 }
 
@@ -377,14 +330,18 @@
     padding-top: 36px;
   }
 
+  .lab-nav .container {
+    gap: 10px 12px;
+  }
+
+  .lab-nav .logo {
+    padding: 8px 10px;
+    font-size: 1.1rem;
+  }
+
   .lab-nav__pages {
     order: 3;
     width: 100%;
-    margin-left: 0;
-  }
-
-  .lab-nav .theme-toggle {
-    margin-left: auto;
   }
 
   .scores {
@@ -406,11 +363,16 @@
   width: auto;
 }
 
+.prose a:hover {
+  background: var(--yellow);
+  color: #000;
+}
+
 .page-image {
   width: 100%;
   max-width: 900px;
   margin: 28px 0;
-  border: 1px solid var(--line);
+  border: 3px solid var(--line);
 }
 
 .page-tags {
@@ -426,7 +388,7 @@
 .page-gallery img {
   width: 100%;
   height: 200px;
-  border: 1px solid var(--line);
+  border: 3px solid var(--line);
   object-fit: cover;
 }
 
@@ -441,8 +403,7 @@
 .prose h3,
 .prose h4 {
   margin: 2rem 0 0.7rem;
-  color: var(--heading);
-  font-family: var(--sans);
+  color: var(--text);
   font-weight: 600;
 }
 
@@ -471,16 +432,15 @@
 .prose pre {
   padding: 16px;
   overflow-x: auto;
-  border: 1px solid var(--line);
-  background: var(--panel-strong);
-  color: var(--heading);
+  border: 3px solid var(--line);
+  background: var(--soft);
+  color: var(--text);
 }
 
 .prose code {
   padding: 0.1em 0.35em;
-  border-radius: 2px;
-  background: var(--panel-strong);
-  color: var(--heading);
+  background: var(--soft);
+  color: var(--text);
 }
 
 .prose pre code {
@@ -490,18 +450,30 @@
 
 .prose blockquote {
   padding-left: 18px;
-  border-left: 2px solid var(--accent);
+  border-left: 6px solid var(--orange);
 }
 
 .skeleton-line {
   width: min(100%, 60ch);
   height: 20px;
   margin-bottom: 16px;
-  border-radius: 2px;
-  background: var(--line);
+  background: var(--soft);
 }
 
 .skeleton-line--title {
   width: min(80%, 420px);
   height: 52px;
+}
+
+.lab .cards {
+  margin-top: 12px;
+}
+
+.lab .card-date {
+  font-size: 1rem;
+}
+
+.lab__note .lab__link,
+.lab__note .lab__link:hover {
+  color: inherit;
 }

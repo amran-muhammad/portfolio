@@ -3,18 +3,19 @@
 (function() {
     var root = document.documentElement;
     var translations = {
-        'Portfolio': 'পোর্টফোলিও',
+        'Projects': 'প্রজেক্ট',
+        'Skip to content': 'মূল অংশে যান',
+        'Hi, I’m': 'হ্যালো, আমি',
         'About': 'পরিচিতি',
         'Resume': 'জীবনবৃত্তান্ত',
         'Contact': 'যোগাযোগ',
-        'View Projects': 'প্রকল্প দেখুন',
+        'View my work': 'আমার কাজ দেখুন',
         'Let’s Talk': 'কথা বলি',
-        'Hi_': 'পরিচিতি_',
-        'Resume_': 'জীবনবৃত্তান্ত_',
-        'projects available': 'টি প্রকল্প উপলব্ধ',
-        'Available for new work': 'নতুন কাজের জন্য উপলব্ধ',
+        'About me.': 'আমার কথা',
+        'Resume.': 'আমার জীবনবৃত্তান্ত',
+        'projects shown': 'টি প্রজেক্ট দেখানো হচ্ছে',
         'No projects match your search. Try another word or category.': 'কোনো প্রজেক্ট পাওয়া যায়নি। অন্য শব্দ বা বিভাগ দিয়ে চেষ্টা করুন।',
-        'QA in practice_': 'বাস্তবে কিউএ_',
+        'QA in practice.': 'বাস্তবে কিউএ',
         'This website is covered by its own Playwright suite. The tests run on desktop and mobile through GitHub Actions on every push, and the results appear on the quality dashboard. You can also hunt for planted bugs in a small demo shop.': 'এই ওয়েবসাইটের নিজস্ব Playwright টেস্ট স্যুট আছে। প্রতিটি পুশে GitHub Actions-এ ডেস্কটপ ও মোবাইলে টেস্ট চলে এবং ফলাফল কোয়ালিটি ড্যাশবোর্ডে দেখা যায়। একটি ছোট ডেমো শপে লুকানো বাগও খুঁজে দেখতে পারেন।',
         'Functional': 'ফাংশনাল',
         'Accessibility': 'অ্যাক্সেসিবিলিটি',
@@ -32,7 +33,6 @@
         'Message': 'বার্তা',
         'Send message': 'বার্তা পাঠান',
         'Back to top': 'উপরে ফিরে যান',
-        '← Portfolio': '← পোর্টফোলিও',
         'Blog': 'ব্লগ',
         'Contact me': 'যোগাযোগ করুন',
         'Sort projects': 'প্রজেক্ট সাজান',
@@ -73,18 +73,15 @@
         }
 
         root.lang = language;
-        root.style.setProperty('--live-label', language === 'bn' ? '"লাইভ প্রোডাক্ট"' : '"Live product"');
-        root.style.setProperty('--live-action', language === 'bn' ? '"লাইভ প্রোডাক্ট দেখুন  ↗"' : '"View live product  ↗"');
         $('#projectSearch').attr('placeholder', language === 'bn' ? 'প্রকল্প বা প্রযুক্তি খুঁজুন' : 'Search projects or technology');
         $('.language-toggle__label').text(language === 'bn' ? 'EN' : 'বাংলা');
         $('.language-toggle').attr('aria-label', language === 'bn' ? 'ইংরেজিতে দেখুন' : 'বাংলায় দেখুন');
         $('.portfolio-toolbar').attr('aria-label', language === 'bn' ? 'প্রকল্প ফিল্টার করুন' : 'Filter projects');
         $('.portfolio-menu').attr('aria-label', language === 'bn' ? 'প্রকল্পের বিভাগ' : 'Project categories');
-        $('.site-preferences').attr('aria-label', language === 'bn' ? 'প্রদর্শন পছন্দ' : 'Display preferences');
         $('.menu__mobile-button').attr('aria-label', language === 'bn' ? 'মেনু খুলুন' : 'Open menu');
         $('.mobile-menu__close').attr('aria-label', language === 'bn' ? 'মেনু বন্ধ করুন' : 'Close menu');
         localStorage.setItem('site-language', language);
-        setTheme(root.getAttribute('data-theme') || 'dark');
+        setTheme(root.getAttribute('data-theme'));
         document.dispatchEvent(new Event('site:language'));
     }
 
@@ -95,7 +92,6 @@
         $('.theme-toggle').attr('aria-label', root.lang === 'bn'
             ? (isDark ? 'লাইট মোড চালু করুন' : 'ডার্ক মোড চালু করুন')
             : (isDark ? 'Switch to light mode' : 'Switch to dark mode'));
-        localStorage.setItem('site-theme', theme);
     }
 
     $('.language-toggle').on('click', function() {
@@ -103,11 +99,12 @@
     });
 
     $('.theme-toggle').on('click', function() {
-        setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        setTheme(theme);
+        localStorage.setItem('theme', theme);
     });
 
     var savedLanguage = localStorage.getItem('site-language') || 'en';
-    var savedTheme = localStorage.getItem('site-theme') || root.getAttribute('data-theme') || 'dark';
+    // The page's <head> has already applied the saved theme.
     setLanguage(savedLanguage);
-    setTheme(savedTheme);
 })();

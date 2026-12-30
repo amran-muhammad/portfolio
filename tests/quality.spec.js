@@ -48,7 +48,7 @@ for (const path of ['/quality.html', '/break.html']) {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
       await page.emulateMedia({ reducedMotion: 'reduce' });
-      await page.addInitScript((value) => localStorage.setItem('site-theme', value), theme);
+      await page.addInitScript((value) => localStorage.setItem('theme', value), theme);
       await page.route('**/data/quality.json', (route) => route.fulfill({ json: report }));
       await page.goto(path);
       await expect(page.locator('#report, #bugs')).toBeVisible();

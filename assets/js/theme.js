@@ -13,7 +13,7 @@
     button.addEventListener('click', function() {
         var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         root.setAttribute('data-theme', theme);
-        localStorage.setItem('site-theme', theme);
+        localStorage.setItem('theme', theme);
         label();
     });
     label();

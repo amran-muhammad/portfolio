@@ -66,7 +66,6 @@ async function main() {
     const page = await browser.newPage();
     await page.route((address) => address.origin !== origin, (route) => route.abort());
     await page.route('**/supabase-config.js', (route) => route.fulfill({ contentType: 'text/javascript', body: `window.SUPABASE_CONFIG = ${JSON.stringify({ url })};` }));
-    await page.route('**/section.js', (route) => route.abort()); // Leaves out the typing effect.
     await page.goto(`${origin}/index.html`, { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('html[data-content="saved"]');
     slots = await page.locator('[data-slot]').evaluateAll((all) => all.map((slot) => [slot.dataset.slot, slot.innerHTML.replace(/<!--.*?-->/g, '').trim()]));

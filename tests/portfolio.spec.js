@@ -87,7 +87,7 @@ test('remembers the language and theme', async ({ page, isMobile }) => {
   await page.locator('.theme-toggle:visible').click();
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('lang', 'bn');
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await expect(page.locator('.contact-form button')).toHaveText('বার্তা পাঠান');
 });
 
@@ -132,6 +132,27 @@ test('contact form rejects an invalid email address', async ({ page }) => {
   expect(await page.evaluate(() => window.sentEmail)).toBeUndefined();
 });
 
+test('the content saved in the page matches the saved copy', async ({ page }) => {
+  // Watches for changes, because an up-to-date page should not flicker.
+  await page.addInitScript(() => {
+    window.replaced = [];
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('[data-slot]').forEach((slot) => new MutationObserver(() => window.replaced.push(slot.dataset.slot)).observe(slot, { childList: true }));
+    });
+  });
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('data-content', 'saved');
+  expect(await page.evaluate(() => window.replaced)).toEqual([]);
+});
+
+test('the moving text can be paused', async ({ page }) => {
+  await page.goto('/');
+  const state = () => page.locator('.marquee__track').evaluate((track) => getComputedStyle(track).animationPlayState);
+  expect(await state()).toBe('running');
+  await page.getByRole('button', { name: 'Pause the moving text' }).press('Enter');
+  expect(await state()).toBe('paused');
+});
+
 test('old contact page leads to the contact form', async ({ page }) => {
   await page.goto('/contact.html');
   await expect(page).toHaveURL(/index\.html#contact$/);
@@ -150,7 +171,7 @@ test('mobile menu works from the keyboard', async ({ page, isMobile }) => {
 for (const theme of ['dark', 'light']) {
   test(`has no accessibility violations in the ${theme} theme`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.addInitScript((value) => localStorage.setItem('site-theme', value), theme);
+    await page.addInitScript((value) => localStorage.setItem('theme', value), theme);
     await page.goto('/');
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([]);

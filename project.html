@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,20 +12,19 @@
   <meta property="og:image" content="https://amran-muhammad.github.io/portfolio/assets/img/social-preview.jpg">
   <script>
     try {
-      document.documentElement.setAttribute('data-theme', localStorage.getItem('site-theme') || 'dark');
-    } catch (error) { /* Storage is blocked, so the dark theme stays. */ }
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+    } catch (error) { /* Storage is blocked, so the light theme stays. */ }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,500&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/color.css">
-  <link rel="stylesheet" href="assets/css/custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
   <link rel="stylesheet" href="assets/css/lab.css">
 </head>
 <body>
   <nav class="lab-nav" aria-label="Main">
     <div class="container">
-      <a href="index.html">← Portfolio</a>
+      <a class="logo" href="index.html" aria-label="AMRAN//QA, home page">AMRAN//QA</a>
       <span class="lab-nav__pages lab-nav__pages--short"></span>
       <button class="preference-button language-toggle" type="button"><span class="language-toggle__label">বাংলা</span></button>
       <button class="preference-button theme-toggle" type="button"><i aria-hidden="true"></i></button>

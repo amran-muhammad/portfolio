@@ -383,7 +383,38 @@
    "description_bn": "জুনিয়র ইঞ্জিনিয়ারদের মেন্টর করি এবং প্রোডাক্ট, কিউএ ও ইঞ্জিনিয়ারিং দলে মানসম্মত কাজের সংস্কৃতি গড়ে তুলি।"
   }
  ],
- "blog_posts": [],
+ "blog_posts": [
+  {
+   "slug": "tests-that-must-fail",
+   "title": "A test you have never seen fail proves nothing",
+   "summary": "A green test suite can mean the product works, or that the tests check nothing. Here is a simple way to tell the difference.",
+   "title_bn": "যে টেস্ট কখনো ফেল করেনি, তা কিছুই প্রমাণ করে না",
+   "cover_alt": null,
+   "cover_path": null,
+   "summary_bn": "সব টেস্ট পাস মানে পণ্য ঠিক আছে, অথবা টেস্ট আসলে কিছুই দেখছে না। পার্থক্য বোঝার একটি সহজ উপায়।",
+   "published_at": "2026-12-30T09:11:52.260742+00:00"
+  },
+  {
+   "slug": "testing-row-level-security",
+   "title": "How to test Supabase row level security",
+   "summary": "Your publishable key is public, so database rules are the real lock on the door. This is how to test that lock from the outside.",
+   "title_bn": "Supabase-এর row level security কীভাবে টেস্ট করবেন",
+   "cover_alt": null,
+   "cover_path": null,
+   "summary_bn": "পাবলিশেবল কী সবার জন্য উন্মুক্ত, তাই আসল তালা হলো ডাটাবেসের নিয়ম। বাইরে থেকে সেই তালা পরীক্ষার উপায়।",
+   "published_at": "2026-12-30T09:10:52.260742+00:00"
+  },
+  {
+   "slug": "mobile-overflow-inner-width",
+   "title": "The mobile overflow bug my test could not see",
+   "summary": "A page scrolled sideways on phones while the test stayed green. The cause was one innocent-looking property: window.innerWidth.",
+   "title_bn": "মোবাইলের যে বাগ আমার টেস্ট ধরতে পারেনি",
+   "cover_alt": null,
+   "cover_path": null,
+   "summary_bn": "ফোনে পেজ পাশে সরে যাচ্ছিল, অথচ টেস্ট পাস করছিল। কারণ ছিল একটি নিরীহ প্রপার্টি: window.innerWidth।",
+   "published_at": "2026-12-30T09:09:52.260742+00:00"
+  }
+ ],
  "experiences": [
   {
    "company": "AppifyLab",

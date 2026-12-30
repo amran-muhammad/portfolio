@@ -287,7 +287,7 @@ test('a lost connection shows an error with a way to try again', async ({ page }
 
 for (const theme of ['dark', 'light']) {
   test(`pages are accessible and fit a phone in the ${theme} theme`, async ({ page }) => {
-    await page.addInitScript((value) => localStorage.setItem('site-theme', value), theme);
+    await page.addInitScript((value) => localStorage.setItem('theme', value), theme);
     const check = async (name) => {
       const { violations } = await new AxeBuilder({ page }).analyze();
       expect(violations.map((v) => `${name}: ${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([]);

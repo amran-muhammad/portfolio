@@ -3,6 +3,7 @@ const { test, expect } = require('@playwright/test');
 const { AxeBuilder } = require('@axe-core/playwright');
 const { createClient } = require('@supabase/supabase-js');
 const { sidewaysOverflow } = require('../../tests/helpers');
+const saved = require('../../data/content.json');
 
 const { API_URL, ANON_KEY, SERVICE_ROLE_KEY } = process.env;
 if (!/^http:\/\/(127\.0\.0\.1|localhost):/.test(API_URL || '')) throw new Error('These tests only run on a local Supabase.');
@@ -33,20 +34,6 @@ test.beforeEach(async ({ page, baseURL }) => {
   await page.route('**/supabase-config.js', (route) => route.fulfill({ contentType: 'text/javascript', body: `window.SUPABASE_CONFIG = ${JSON.stringify({ url: API_URL, publishableKey: ANON_KEY })};` }));
 });
 test.afterEach(() => { expect(errors).toEqual([]); });
-
-test('the saved copy in the page matches the starting content', async ({ page }) => {
-  // Watches for changes, because an up-to-date page should not flicker.
-  await page.addInitScript(() => {
-    window.replaced = [];
-    document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('[data-slot]:not(h2)').forEach((slot) => new MutationObserver(() => window.replaced.push(slot.dataset.slot)).observe(slot, { childList: true }));
-    });
-  });
-  await page.goto('/');
-  await live(page);
-  await expect(page.locator('.project-card')).toHaveCount(10);
-  expect(await page.evaluate(() => window.replaced)).toEqual([]);
-});
 
 test('empty sections stay hidden', async ({ page }) => {
   await page.goto('/');
@@ -80,12 +67,12 @@ test('switching the language keeps edited content', async ({ page }) => {
   await set('profiles', { availability: 'Edited availability', availability_bn: null });
   await page.goto('/');
   await live(page);
-  await expect(page.locator('.personal-profile__tag')).toHaveText('Edited availability');
+  await expect(page.locator('.portrait__tag')).toHaveText('Edited availability');
   await page.locator('.menu .language-toggle').first().click();
   // Without a Bangla version the English one stays. Everything else changes.
-  await expect(page.locator('.personal-profile__tag')).toHaveText('Edited availability');
+  await expect(page.locator('.portrait__tag')).toHaveText('Edited availability');
   await expect(page.locator('#portfolio_header')).toContainText('আমার');
-  await expect(page.locator('#portfolio')).toContainText('ব্যবহৃত প্রযুক্তি');
+  await expect(page.locator('#portfolio')).toContainText('লাইভ ডেমো');
 });
 
 test('sorts projects', async ({ page }) => {
@@ -208,7 +195,7 @@ test('works from the saved copy when Supabase is down', async ({ page }) => {
   await page.route(`${API_URL}/**`, (route) => route.abort());
   await page.goto('/');
   await expect(page.locator('html')).toHaveAttribute('data-content', 'saved');
-  await expect(page.locator('.project-card')).toHaveCount(10);
+  await expect(page.locator('.project-card')).toHaveCount(saved.projects.length);
   await expect(page.locator('#portfolio_header')).toContainText('আমার');
 
   await page.goto('/blog.html');
