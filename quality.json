@@ -1,0 +1,568 @@
+{
+  "generatedAt": "2026-12-30T12:12:50.959Z",
+  "source": "ci",
+  "runUrl": "https://github.com/amran-muhammad/portfolio/actions/runs/52746915221",
+  "tests": {
+    "passed": 83,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 1,
+    "durationMs": 35895,
+    "list": [
+      {
+        "title": "demo shop, fixed version: quantity check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 529
+      },
+      {
+        "title": "demo shop, fixed version: quantity check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 596
+      },
+      {
+        "title": "demo shop, broken version: quantity check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 5525
+      },
+      {
+        "title": "demo shop, broken version: quantity check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 5466
+      },
+      {
+        "title": "demo shop, fixed version: coupon check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1008
+      },
+      {
+        "title": "demo shop, fixed version: coupon check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 878
+      },
+      {
+        "title": "demo shop, broken version: coupon check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 6052
+      },
+      {
+        "title": "demo shop, broken version: coupon check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 5476
+      },
+      {
+        "title": "demo shop, fixed version: shipping check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 196
+      },
+      {
+        "title": "demo shop, fixed version: shipping check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 317
+      },
+      {
+        "title": "demo shop, broken version: shipping check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 5208
+      },
+      {
+        "title": "demo shop, broken version: shipping check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 5464
+      },
+      {
+        "title": "demo shop, fixed version: badge check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 184
+      },
+      {
+        "title": "demo shop, fixed version: badge check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 276
+      },
+      {
+        "title": "demo shop, broken version: badge check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 5235
+      },
+      {
+        "title": "demo shop, broken version: badge check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 5278
+      },
+      {
+        "title": "demo shop, fixed version: email check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 653
+      },
+      {
+        "title": "demo shop, fixed version: email check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 636
+      },
+      {
+        "title": "demo shop, broken version: email check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 5684
+      },
+      {
+        "title": "demo shop, broken version: email check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 5797
+      },
+      {
+        "title": "demo shop, fixed version: double check passes",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1457
+      },
+      {
+        "title": "demo shop, fixed version: double check passes",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1482
+      },
+      {
+        "title": "demo shop, broken version: double check catches the planted bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1523
+      },
+      {
+        "title": "demo shop, broken version: double check catches the planted bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1506
+      },
+      {
+        "title": "demo shop: normal use triggers no bug",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1458
+      },
+      {
+        "title": "demo shop: normal use triggers no bug",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1545
+      },
+      {
+        "title": "demo shop: answers show the real test code, and start again hides them",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 304
+      },
+      {
+        "title": "demo shop: answers show the real test code, and start again hides them",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 413
+      },
+      {
+        "title": "loads without errors, missing files, broken images or sideways scroll",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 918
+      },
+      {
+        "title": "loads without errors, missing files, broken images or sideways scroll",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1643
+      },
+      {
+        "title": "has search and social sharing details",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 578
+      },
+      {
+        "title": "has search and social sharing details",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 436
+      },
+      {
+        "title": "every in-page link has a target",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 652
+      },
+      {
+        "title": "every in-page link has a target",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 492
+      },
+      {
+        "title": "filters projects by All",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 619
+      },
+      {
+        "title": "filters projects by All",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 621
+      },
+      {
+        "title": "filters projects by SaaS",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 601
+      },
+      {
+        "title": "filters projects by SaaS",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 596
+      },
+      {
+        "title": "filters projects by Tools",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 700
+      },
+      {
+        "title": "filters projects by Tools",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 661
+      },
+      {
+        "title": "filters projects by Experiences",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 607
+      },
+      {
+        "title": "filters projects by Experiences",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 647
+      },
+      {
+        "title": "filters projects by Commerce",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 642
+      },
+      {
+        "title": "filters projects by Commerce",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 721
+      },
+      {
+        "title": "searches projects and explains an empty result",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 658
+      },
+      {
+        "title": "searches projects and explains an empty result",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 637
+      },
+      {
+        "title": "remembers the language and theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1190
+      },
+      {
+        "title": "remembers the language and theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1371
+      },
+      {
+        "title": "downloads the CV",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 605
+      },
+      {
+        "title": "downloads the CV",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 578
+      },
+      {
+        "title": "Let’s Talk opens the contact form",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2007
+      },
+      {
+        "title": "Let’s Talk opens the contact form",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1936
+      },
+      {
+        "title": "contact form sends the message",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2495
+      },
+      {
+        "title": "contact form sends the message",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 2549
+      },
+      {
+        "title": "contact form keeps the message when sending fails",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2430
+      },
+      {
+        "title": "contact form keeps the message when sending fails",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 2561
+      },
+      {
+        "title": "contact form rejects an invalid email address",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2519
+      },
+      {
+        "title": "contact form rejects an invalid email address",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 2620
+      },
+      {
+        "title": "the content saved in the page matches the saved copy",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 340
+      },
+      {
+        "title": "the content saved in the page matches the saved copy",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 373
+      },
+      {
+        "title": "the moving text can be paused",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 373
+      },
+      {
+        "title": "the moving text can be paused",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 476
+      },
+      {
+        "title": "old contact page leads to the contact form",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 361
+      },
+      {
+        "title": "old contact page leads to the contact form",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 468
+      },
+      {
+        "title": "mobile menu works from the keyboard",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 675
+      },
+      {
+        "title": "has no accessibility violations in the dark theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2188
+      },
+      {
+        "title": "has no accessibility violations in the dark theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 2376
+      },
+      {
+        "title": "has no accessibility violations in the light theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 2244
+      },
+      {
+        "title": "has no accessibility violations in the light theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 2509
+      },
+      {
+        "title": "dashboard shows the live results, including failures",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 295
+      },
+      {
+        "title": "dashboard shows the live results, including failures",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 502
+      },
+      {
+        "title": "dashboard falls back to the saved results",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 255
+      },
+      {
+        "title": "dashboard falls back to the saved results",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 465
+      },
+      {
+        "title": "dashboard explains when no results load",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 334
+      },
+      {
+        "title": "dashboard explains when no results load",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 426
+      },
+      {
+        "title": "/quality.html is accessible and fits the screen in the dark theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1400
+      },
+      {
+        "title": "/quality.html is accessible and fits the screen in the dark theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1378
+      },
+      {
+        "title": "/quality.html is accessible and fits the screen in the light theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1356
+      },
+      {
+        "title": "/quality.html is accessible and fits the screen in the light theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1330
+      },
+      {
+        "title": "/break.html is accessible and fits the screen in the dark theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1350
+      },
+      {
+        "title": "/break.html is accessible and fits the screen in the dark theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1084
+      },
+      {
+        "title": "/break.html is accessible and fits the screen in the light theme",
+        "project": "desktop",
+        "status": "passed",
+        "ms": 1302
+      },
+      {
+        "title": "/break.html is accessible and fits the screen in the light theme",
+        "project": "mobile",
+        "status": "passed",
+        "ms": 1066
+      },
+      {
+        "title": "mobile menu works from the keyboard",
+        "project": "desktop",
+        "status": "skipped",
+        "ms": 120
+      }
+    ]
+  },
+  "lighthouse": {
+    "performance": 94,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100
+  },
+  "history": [
+    {
+      "date": "2026-12-29T13:05:10.015Z",
+      "passed": 79,
+      "failed": 0,
+      "durationMs": 37902,
+      "performance": 84
+    },
+    {
+      "date": "2026-12-29T13:18:16.715Z",
+      "passed": 79,
+      "failed": 0,
+      "durationMs": 40492,
+      "performance": 90
+    },
+    {
+      "date": "2026-12-30T10:05:09.194Z",
+      "passed": 79,
+      "failed": 0,
+      "durationMs": 48021,
+      "performance": 83
+    },
+    {
+      "date": "2026-12-30T10:38:43.530Z",
+      "passed": 83,
+      "failed": 0,
+      "durationMs": 32413,
+      "performance": 85
+    },
+    {
+      "date": "2026-12-30T11:13:49.403Z",
+      "passed": 83,
+      "failed": 0,
+      "durationMs": 32296,
+      "performance": 79
+    },
+    {
+      "date": "2026-12-30T12:12:50.959Z",
+      "passed": 83,
+      "failed": 0,
+      "durationMs": 35895,
+      "performance": 94
+    }
+  ]
+}
