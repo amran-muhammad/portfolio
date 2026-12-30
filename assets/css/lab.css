@@ -477,7 +477,15 @@
 }
 
 .prose code {
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+  background: var(--panel-strong);
   color: var(--heading);
+}
+
+.prose pre code {
+  padding: 0;
+  background: none;
 }
 
 .prose blockquote {

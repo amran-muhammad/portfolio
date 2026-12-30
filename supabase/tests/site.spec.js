@@ -144,7 +144,7 @@ test('blog has pages, and posts open', async ({ page }) => {
   await page.goto('/blog.html');
   await expect(page.getByText('No posts yet')).toBeVisible();
   await database.from('blog_posts').insert(Array.from({ length: 11 }, (_, index) => ({
-    slug: `post-${index + 1}`, title: `Post number ${index + 1}`, title_bn: `পোস্ট ${index + 1}`, summary: 'Summary', body: '# Part\n\n```\ncode <b>\n```', tags: ['Testing'],
+    slug: `post-${index + 1}`, title: `Post number ${index + 1}`, title_bn: `পোস্ট ${index + 1}`, summary: 'Summary', body: '# Part\n\nSome `inline code` here.\n\n```\ncode <b>\n```', tags: ['Testing'],
     is_published: true, published_at: new Date(Date.UTC(2026, 0, index + 1)).toISOString(),
   }))).throwOnError();
 
@@ -158,6 +158,7 @@ test('blog has pages, and posts open', async ({ page }) => {
   await page.getByRole('link', { name: 'Post number 1', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Post number 1' })).toBeVisible();
   await expect(page.locator('pre')).toHaveText('code <b>');
+  expect((await new AxeBuilder({ page }).analyze()).violations.map((violation) => violation.id)).toEqual([]);
   await page.locator('.language-toggle').click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('পোস্ট 1');
 
