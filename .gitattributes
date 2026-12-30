@@ -1,0 +1,2 @@
+# Windows line endings would end up inside the starting content.
+*.sql text eol=lf

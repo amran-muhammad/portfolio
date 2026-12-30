@@ -59,7 +59,7 @@ export const modules = [
     ],
   },
   {
-    id: 'skills', title: 'Skills', one: 'skill', table: 'skills', name: 'name', order: [['category_id', true], ['sort_order', true]], count: true,
+    id: 'skills', title: 'Skills', one: 'skill', table: 'skills', name: 'name', select: '*, skill_categories(sort_order)', order: [['skill_categories(sort_order)', true], ['sort_order', true]], count: true,
     columns: [['category_id', 'Category'], ['level', 'Level']],
     fields: [
       { name: 'name', label: 'Name', required: true, max: 80, bn: true },

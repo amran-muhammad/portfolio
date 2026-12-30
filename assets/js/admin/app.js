@@ -91,7 +91,7 @@ async function list(module) {
     const current = ++request;
     body.replaceChildren(...[1, 2, 3].map(() => h('tr', { class: 'skeleton', 'aria-hidden': 'true' }, h('td', { colspan: width }, h('span')))));
     try {
-      let query = client.from(module.table).select('*', { count: 'exact' });
+      let query = client.from(module.table).select(module.select || '*', { count: 'exact' });
       const term = search.value.trim();
       if (term) query = query.ilike(module.name, `%${term.replace(/[\\%_]/g, '\\$&')}%`);
       if (module.messages && unread.checked) query = query.eq('is_read', false);
