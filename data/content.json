@@ -385,34 +385,34 @@
  ],
  "blog_posts": [
   {
-   "slug": "tests-that-must-fail",
-   "title": "A test you have never seen fail proves nothing",
-   "summary": "A green test suite can mean the product works, or that the tests check nothing. Here is a simple way to tell the difference.",
-   "title_bn": "যে টেস্ট কখনো ফেল করেনি, তা কিছুই প্রমাণ করে না",
-   "cover_alt": null,
-   "cover_path": null,
-   "summary_bn": "সব টেস্ট পাস মানে পণ্য ঠিক আছে, অথবা টেস্ট আসলে কিছুই দেখছে না। পার্থক্য বোঝার একটি সহজ উপায়।",
-   "published_at": "2026-12-30T09:11:52.260742+00:00"
+   "slug": "how-an-llm-works",
+   "title": "What an LLM really does when it answers you",
+   "summary": "A language model picks the next piece of text, again and again. Understanding that one step explains most of its strange behaviour.",
+   "title_bn": "উত্তর দেওয়ার সময় একটি LLM আসলে কী করে",
+   "cover_alt": "Example of a model choosing the next word after \"The tester found a\", with bug as the most likely word",
+   "cover_path": "assets/img/blog/llm-next-token.webp",
+   "summary_bn": "একটি ভাষা মডেল বারবার পরের টুকরো লেখাটি বেছে নেয়। এই একটি ধাপ বুঝলেই এর বেশিরভাগ অদ্ভুত আচরণ বোঝা যায়।",
+   "published_at": "2026-12-30T12:09:23.804077+00:00"
   },
   {
-   "slug": "testing-row-level-security",
-   "title": "How to test Supabase row level security",
-   "summary": "Your publishable key is public, so database rules are the real lock on the door. This is how to test that lock from the outside.",
-   "title_bn": "Supabase-এর row level security কীভাবে টেস্ট করবেন",
-   "cover_alt": null,
-   "cover_path": null,
-   "summary_bn": "পাবলিশেবল কী সবার জন্য উন্মুক্ত, তাই আসল তালা হলো ডাটাবেসের নিয়ম। বাইরে থেকে সেই তালা পরীক্ষার উপায়।",
-   "published_at": "2026-12-30T09:10:52.260742+00:00"
+   "slug": "what-is-an-ai-agent",
+   "title": "What is an AI agent? The simple loop behind the big name",
+   "summary": "An agent is a language model, some tools and a loop. Here is the loop in a few lines, and how to tell whether you need one.",
+   "title_bn": "AI এজেন্ট কী? বড় নামের পেছনের সহজ লুপ",
+   "cover_alt": "The agent loop: the model decides, your code runs a tool, and the result goes back to the model",
+   "cover_path": "assets/img/blog/agent-loop.webp",
+   "summary_bn": "এজেন্ট হলো একটি ভাষা মডেল, কিছু টুল আর একটি লুপ। কয়েক লাইনে সেই লুপ, এবং আপনার এটি দরকার কি না তা বোঝার উপায়।",
+   "published_at": "2026-12-30T12:08:23.804077+00:00"
   },
   {
-   "slug": "mobile-overflow-inner-width",
-   "title": "The mobile overflow bug my test could not see",
-   "summary": "A page scrolled sideways on phones while the test stayed green. The cause was one innocent-looking property: window.innerWidth.",
-   "title_bn": "মোবাইলের যে বাগ আমার টেস্ট ধরতে পারেনি",
-   "cover_alt": null,
-   "cover_path": null,
-   "summary_bn": "ফোনে পেজ পাশে সরে যাচ্ছিল, অথচ টেস্ট পাস করছিল। কারণ ছিল একটি নিরীহ প্রপার্টি: window.innerWidth।",
-   "published_at": "2026-12-30T09:09:52.260742+00:00"
+   "slug": "prompt-injection",
+   "title": "Prompt injection: when a web page gives your AI orders",
+   "summary": "An AI assistant cannot reliably tell the text it reads from the orders it should follow. What that means, and how to limit the damage.",
+   "title_bn": "প্রম্পট ইনজেকশন: ওয়েব পেজ যখন আপনার AI-কে আদেশ দেয়",
+   "cover_alt": "A product review with a hidden order for the AI assistant that reads it",
+   "cover_path": "assets/img/blog/prompt-injection.webp",
+   "summary_bn": "AI সহকারী যে লেখা পড়ে আর যে আদেশ মানবে, এ দুটির পার্থক্য নিশ্চিতভাবে করতে পারে না। এর মানে কী, আর ক্ষতি কমাবেন কীভাবে।",
+   "published_at": "2026-12-30T12:07:23.804077+00:00"
   }
  ],
  "experiences": [
